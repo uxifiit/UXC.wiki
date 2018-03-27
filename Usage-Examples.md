@@ -1,6 +1,6 @@
 UXC is designed to give us more freedom in conducting user studies both in multiple eye trackers laboratory and individually on a single computer. Here, we give example for main 3 types of experiment session recording.
 
-Experiment session recording can be defined through the UXC application interface or by supplying Session Definition JSON file. See User Manual - [Define session recording](session-recording) and [Stimuli timeline steps definition](stimuli-timeline-definition) sections for more details. 
+Experiment session recording can be defined through the UXC application interface or by supplying Session Definition JSON file. See User Manual - [Session Recording Definition](Session-Recording-Definition) and [Stimuli timeline steps definition](stimuli-timeline-definition) sections for more details. 
 
 ### Locally defined session recording
 

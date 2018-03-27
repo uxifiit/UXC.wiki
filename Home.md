@@ -1,4 +1,4 @@
-UXC is a client application designed for conducting group user studies, data recording and controlling the experiment sessions. UXC is a part of the UXI Group Studies infrastructure developed at [User eXperience and Interaction Research Center](http://www.uxi.sk/) at [Faculty of Informatics of Information Technologies, Slovak University of Technology in Bratislava](http://fiit.stuba.sk/).
+UXC is a client application designed for conducting group user studies, data recording and controlling the experiment sessions. UXC is a part of the UXI Group Studies infrastructure developed at [User eXperience and Interaction Research Center](https://www.uxi.sk/) at [Faculty of Informatics of Information Technologies, Slovak University of Technology in Bratislava](https://fiit.stuba.sk/).
 
 Main features are: 
 * Controlling devices for recording an experiment session
