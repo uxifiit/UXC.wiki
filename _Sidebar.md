@@ -10,8 +10,8 @@
 * API Reference
   + [Access data during recording](Access-Data-during-Recording)
 * Installation manual
-  + [Ports reservation and firewall setup](ports-firewall-setup)
-  + [Local HTTPS support setup](Local-HTTPS-Support-Setup)
+  + [Firewall setup](Firewall-Setup)
+  + [HTTPS localhost](Enabling-HTTPS-for-Localhost)
 * Contributing
   + [Build](How-to-Build)
 * [Project documentation](project-documentation)
