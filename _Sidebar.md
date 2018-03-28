@@ -2,9 +2,10 @@
 * [Usage examples](Usage-Examples)
 * User manual
   + [Session recording definition](Session-Recording-Definition)
-  + [Stimuli timeline definition](Stimuli-Timeline-Definition)
+  + [Stimuli timeline](Stimuli-Timeline)
+  + [Session recording data](Session-Recording-Data)
+  + [Devices and recording data](Devices-and-Recording-Data-Description)
   + [Access data during recording](Access-Data-during-Recording)
-  + [Devices and recording data description](Devices-and-Recording-Data-Description)
   + [Retrieve session data after the recording](Retrieve-Session-Data-after-the-Recording)
   + [Upload recording to UXR](Upload-Recording-to-UXR)
   + [App configuration](App-configuration)
