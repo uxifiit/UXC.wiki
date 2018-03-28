@@ -29,7 +29,7 @@ Each device required for the session recording is specified with the typecode of
     * `"WCA"` - [Webcam audio recording](Webcam-Audio-Recording)
     * `"WCV"` - [Webcam video recording](Webcam-Audio-Recording)
     * `"SC"` - [Screencast video recording](Screencast-Video-Recording)
-* `configuration` : object (optional) - key-value configuration settings for the device. See description of each device for available settings, if any; otherwise ignore.
+* `configuration` : object (optional) - key-value configuration settings for the device. See description of each device for available settings, if any; otherwise, ignore.
 
 
 ## Examples

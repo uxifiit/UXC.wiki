@@ -22,7 +22,7 @@ The eye tracker calibration step consists of these steps:
 
 ## Calibration plan
 
-The default calibration plan is the 9-point plan. This plan may be overriden with custom plan using the `customPlan` property in step definition:
+The default calibration plan is the 9-point plan:
 
 ```javascript
 [
@@ -32,7 +32,7 @@ The default calibration plan is the 9-point plan. This plan may be overriden wit
 ]
 ```
 
-This plan results in the following point animation, starting in the top left corner.
+This plan results in the following point animation, starting in the top left corner. Default plan may be overriden with custom plan using the `customPlan` property in step definition.
 
 ```
 [*]      *       *
