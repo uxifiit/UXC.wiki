@@ -3,17 +3,17 @@
 * User manual
   + [Session recording definition](Session-Recording-Definition)
   + [Stimuli timeline](Stimuli-Timeline-Definition)
-  + [Session recording data](Session-Recording-Data)
+  + [Session data](Session-Data)
   + [Devices and recording data](Devices-and-Recording-Data-Description)
-  + [Access data during recording](Access-Data-during-Recording)
-  + [Retrieve session data after the recording](Retrieve-Session-Data-after-the-Recording)
   + [Upload recording to UXR](Upload-Recording-to-UXR)
   + [App configuration](App-configuration)
+* API Reference
+  + [Access data during recording](Access-Data-during-Recording)
 * Installation manual
   + [Ports reservation and firewall setup](ports-firewall-setup)
   + [Local HTTPS support setup](Local-HTTPS-Support-Setup)
-* [Development manual](development-manual)
-  + [Build](build)
+* Contributing
+  + [Build](How-to-Build)
 * [Project documentation](project-documentation)
   + [Architecture](architecture)
   + [Extension points](extension-points)

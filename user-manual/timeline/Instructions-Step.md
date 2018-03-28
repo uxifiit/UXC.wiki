@@ -1,3 +1,5 @@
+Display textual instructions to the participant. Instructions are displayed at the center of the screen. This step may be completed using hotkey or timeout (from StepCompletionSettings object), or by showing *Continue* button in the bottom right corner of the screen, which the user may click on to advance to next step in the timeline.
+
 ## Definition
 
 * `actionType : "Instructions"` (required)

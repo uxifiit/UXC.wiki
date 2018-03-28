@@ -6,7 +6,7 @@ UXC is a client application designed for conducting group studies with eye track
 * Connection with the UXR management application for:
   + Remote start and control of the session recording,
   + Upload recording data on session finish
-* Integration options for 3rd party applications used in the experiment, e.g., a web or desktop application, providing them with:
+* Integration options for 3rd party applications used in the experiment, e.g., a web or desktop application through locally hosted REST API and web sockets, providing them with:
   + Real-time access to eye tracking and other session recording data 
   + Session recording control, i.e., to start/stop recording, query status, or control stimuli timeline playback
   + Writing custom events
@@ -54,6 +54,7 @@ UXC allows the session recording to be controlled in 3 ways:
 * Locally, using the application user interface, or
 * Through the REST and web socket API by a 3rd party application.
 
+See [API Reference](API-Reference) section for details.
 
 ## Authors
 * Martin Konopka - [@martinkonopka](https://github.com/martinkonopka)

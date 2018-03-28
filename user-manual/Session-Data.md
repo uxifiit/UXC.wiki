@@ -4,6 +4,8 @@ For each completed session recording, set of data files are stored in the local 
 C:\Users\<username>\AppData\Local\UXC\recording\<session identifier>\
 ```
 
+<!-- screenshot -->
+
 The session recording folder contains these files:
 * `definition.json` - JSON file with definition object for this recording, see [Session Definition](Session-Recording-Definition#Session definition JSON structure) for details.
 * `session.json` - JSON file with events that occurred during the session recording, including changes in session state and timeline playback. See [Session events](#session-events) below for details. 

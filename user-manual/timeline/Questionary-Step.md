@@ -1,4 +1,4 @@
-Displays the questionary form to the participant with questions of two type: 
+Display a questionary form to the participant with questions of two type: 
 * Text input answer - displays text box for input,
 * Choose answer - list of answers, each with checkbox.
 
