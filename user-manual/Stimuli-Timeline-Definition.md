@@ -26,7 +26,7 @@ session       session                                session running            
 These rules apply for every session recording: 
 * Welcome step may be omitted (ignored), if specified.
 * Pre-session timeline is optional and may be empty. 
-* Session timeline may be empty, but defaults to a single [Show Desktop](timeline-show-desktop-step) step.
+* Session timeline may be empty, but defaults to a single [Show Desktop](Show-Desktop-Step) step.
 * Post-session timeline is optional and may be empty.
 
 Each timeline step is defined with its action and completion settings. Step may be completed with timeout, hotkey press, or on its own, e.g., the participant clicks on the button to continue from instructions, or confirms the eye tracker calibration. 
@@ -46,13 +46,13 @@ Each timeline step is defined with its action and completion settings. Step may 
 
 Currently, these steps are supported:
 
-* [Eye Tracker Calibration](timeline-eye-tracker-calibration-step)
-* [Eye Tracker Validation](timeline-eye-tracker-validation-step)
-* [Instructions](timeline-instructions-step)
-* [Questionary](timeline-questionary-step)
-* [Show Desktop](timeline-show-desktop-step)
-* [Launch Program](timeline-launch-program-step)
-* [Fixation Filter](timeline-fixation-filter-step)
+* [Eye Tracker Calibration](Eye-Tracker-Calibration-Step)
+* [Eye Tracker Validation](Eye-Tracker-Validation-Step)
+* [Instructions](Instructions-Step)
+* [Questionary](Questionary-Step)
+* [Show Desktop](Show-Desktop-Step)
+* [Launch Program](Launch-Program-Step)
+* [Fixation Filter](Fixation-Filter-Step)
 
 ### Example
 
@@ -77,8 +77,6 @@ See details of each step for more examples.
 
 For every timeline step executed during the recording, result data are stored alongside the original step definition in the session recording data. 
 In addition to common properties, each step may add its own specific properties to the result data object, see their description for more details.
-
-### Definition
 
 * `step` : [TimelineStep](#timeline-step-definition) - original definition object of the executed step.
 * `startedAt` : DateTime - local timestamp when the step execution started, i.e., when it was displayed to the participant.

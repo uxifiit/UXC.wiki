@@ -5,12 +5,12 @@ At the start of the recording session, welcome step may be displayed to describe
 * `ignore` : boolean - whether the welcome step should be displayed or ignored. 
 * `customTitle` : string (optional) - title of the experiment displayed to the participant. If empty, session name from the session definition is used.
 * `description` : string (optional) - instructions for experiment displayed to the participant.
-* [Questionary](timeline-questionary-step) step properties (optional).
+* [Questionary](questionary-step#definition) step properties (optional).
 
 ## Result
 
 * `resultType` - `"Successful"` if the participant started recording; otherwise, `"Failed"`.
-* Additional result values for questionary, if was included. See [Questionary step - Result](timeline-questionary-step) for details. 
+* Additional result values for questionary, if was included. See [Questionary step - Result](questionary-step#result) for details. 
 
 
 

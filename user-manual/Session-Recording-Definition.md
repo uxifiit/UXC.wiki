@@ -7,14 +7,14 @@ Every session recording is defined with the Session Definition object.
 * `name` : string - name of the session recording. 
 * `project` : string (optional) - name of the project which this session belongs to.
 * `devices` : [DeviceDefinition](#device-definition)[] - selection of devices for session recording.
-* `welcome` : [WelcomeStep](welcome-step) (optional) - definition of the first timeline step with introduction into the experiment, may be omitted or ignored. Welcome step is a special [Timeline step](#timeline-step), see step details for options.
-* `preSessionSteps` : [TimelineStep](#timeline-step)[] (optional) - array of stimuli which are executed in sequence *before* the recording with devices starts. No data is recorded during this part of the session. 
-  + **Example:** Eye tracker calibration must be done before the eye tracker starts recording data. Use [Eye Tracker Calibration](timeline-eye-tracker-calibration-step) step in this timeline. Other steps may be used as well, e.g., [Instructions](timeline-instructions-step) step, [Questionary](timeline-questionary-step) step, etc.
-* `sessionSteps` : [TimelineStep](#timeline-steps)[] (optional) - the main stimuli timeline with steps executed during the recording. 
-  + If ommitted or the array is empty, defaults to the single [Show Desktop](timeline-show-desktop-step) step.
-  + **Note**, do not use [Eye Tracker Calibration](timeline-eye-tracker-calibration-step) step here, since the eye tracker will be recording data and will not be able to switch into calibration mode. Instead, use the [Eye Tracker Validation](timeline-eye-tracker-validation-step) step to display similar points sequence for eye tracking data validation.
-* `postSessionSteps` : [TimelineStep](#timeline-steps)[] (optional) - last sequence of steps displayed after the main timeline is completed. No data is recorded with devices during this part of the session.
-  + **Example**: show concluding [Instructions](timeline-instructions-step) to the participant, e.g., "Thanks for participating.", or give [Questionary](timeline-questionary-step), answers will be still saved to the session data.
+* `welcome` : [WelcomeStep](Welcome-Step) (optional) - definition of the first timeline step with introduction into the experiment, may be omitted or ignored. Welcome step is a special [Timeline step](Stimuli-Timeline-Definition#timeline-step-definition), see step details for options.
+* `preSessionSteps` : [TimelineStep](Stimuli-Timeline-Definition#timeline-step-definition)[] (optional) - array of stimuli which are executed in sequence *before* the recording with devices starts. No data is recorded during this part of the session. 
+  + **Example:** Eye tracker calibration must be done before the eye tracker starts recording data. Use [Eye Tracker Calibration](Eye-Tracker-Calibration-Step) step in this timeline. Other steps may be used as well, e.g., [Instructions](Instructions-Step) step, [Questionary](Questionary-Step) step, etc.
+* `sessionSteps` : [TimelineStep](Stimuli-Timeline-Definition#timeline-step-definition)[] (optional) - the main stimuli timeline with steps executed during the recording. 
+  + If ommitted or the array is empty, defaults to the single [Show Desktop](Show-Desktop-Step) step.
+  + **Note**, do not use [Eye Tracker Calibration](Eye-Tracker-Calibration-Step) step here, since the eye tracker will be recording data and will not be able to switch into calibration mode. Instead, use the [Eye Tracker Validation](Eye-Tracker-Validation-Step) step to display similar points sequence for eye tracking data validation.
+* `postSessionSteps` : [TimelineStep](Stimuli-Timeline-Definition#timeline-step-definition)[] (optional) - last sequence of steps displayed after the main timeline is completed. No data is recorded with devices during this part of the session.
+  + **Example**: show concluding [Instructions](Instructions-Step) to the participant, e.g., "Thanks for participating.", or give [Questionary](Questionary-Step), answers will be still saved to the session data.
 
 
 ## Device definition

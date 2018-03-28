@@ -2,7 +2,7 @@
 * [Usage examples](Usage-Examples)
 * User manual
   + [Session recording definition](Session-Recording-Definition)
-  + [Stimuli timeline](Stimuli-Timeline)
+  + [Stimuli timeline](Stimuli-Timeline-Definition)
   + [Session recording data](Session-Recording-Data)
   + [Devices and recording data](Devices-and-Recording-Data-Description)
   + [Access data during recording](Access-Data-during-Recording)

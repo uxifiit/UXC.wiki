@@ -1,31 +1,30 @@
-Each session with eye tracker should start with the eye tracker calibration. Use this step in the *pre-session* timeline of the [Session Definition](Session-Recording-Definition).
+Each session with eye tracker should start with the eye tracker calibration. Use this step in the *pre-session* timeline of the [Session Definition](Session-Recording-Definition). 
 
+For calibrating the eye tracker, circle point is animated on the screen, following the [calibration plan](#calibration-plan) (point sequence), stopping at each point location for a while when the tracker collects data samples for that location on the screen. 
+
+The eye tracker calibration step consists of these steps: 
+1. **Head positioning** - participant should adjust his or her posture, or readjust the display with mounted eye tracker, to be in 60 cm distance from the screen and eyes tracked in the middle of the track box. For proper head positioning, eyes position and head distance are displayed to guide the participant. When the head positioning is completed and participant feels comfortable, he or she starts the calibration procedure.
+2. **Point animation** for calibration plan, participant follows animated circle point on the screen with gaze.
+3. **Calibration result** - visual comparison of locations of calibration points and recorded samples, returned by the eye tracker. Calibration status is evaluated and guides participant to either continue in the recording (submit the calibration) or retry the calibration (jump back to step 1).  
 
 ## Definition 
-<!--
-* (optional) `plan` : `string` - name of the predefined calibration plan - one of the values `Basic9, Basic5, Diamond12`. See below for description.
-    * Default `"Basic9"` is used if no `plan`, nor `customPlan`, is specified.
--->
 
-* `actionType : "EyeTrackerCalibration"`
+* `actionType : "EyeTrackerCalibration"` (required)
 * `customPlan` : Point[] (optional) - custom sequence of calibration points. Each point is normalized value of the screen resolution, e.g., center point is `[ 0.5, 0.5 ]`. Specifying the custom plan overrides the default 9-point plan. Points may be defined in 2 ways, e.g, for *(0.4, 0.3)* point: 
     * As a tuple `[ 0.4, 0.3 ]`, or
     * As a Point object `{ x : 0.4, y : 0.3 }`
 
 ## Result
 
-* `resultType` - `"Successful"`, if user completed the calibration; otherwise, `"Failed"`. 
-
-No more data is stored here, calibration data is stored in the eye tracker device log file in the session recording data folder. 
+* `resultType` - `"Successful"`, if participant completed the calibration; otherwise, `"Failed"`. 
+* `calibrations` - [CalibrationDetails](#calibration-details)[] - array of all executed calibrations in this step. 
 
 
 ## Calibration plan
 
-For the eye tracker calibration, circle point is animated on the screen, following the calibration point sequence (plan), stopping at the point locations for a while when the tracker trains the eye model for that location on the screen. 
+The default calibration plan is the 9-point plan. This plan may be overriden with custom plan using the `customPlan` property in step definition:
 
-The default calibration plan is the 9-point plan. Custom plan may be speficied in the `customPlan` property:
-
-```
+```javascript
 [
     [ 0.1, 0.1 ], [ 0.1, 0.5 ], [ 0.1, 0.9 ], 
     [ 0.5, 0.1 ], [ 0.5, 0.5 ], [ 0.5, 0.9 ], 
@@ -44,6 +43,24 @@ This plan results in the following point animation, starting in the top left cor
  | /     | /     |
  *       *       *
 ```
+
+## Calibration details
+
+Contains information of performed calibration. 
+
+* `points` : CalibrationPointResult[] - array of calibration point results, each contains:
+  * `truePosition` : Point - original location of calibration point from plan
+  * `samples` : CalibrationSample[] - array of calibration samples from the eye tracker, each contains:
+    * `leftEye` : CalibrationEyeSample - calibration sample for the left eye.
+        * `point` : Point - normalized gaze point.
+        * `status` : string - one of the following values: `"ValidAndUsedInCalibration"`, `"ValidButNotUsedInCalibration"`, or `"FailedOrInvalid"`.
+    * `rightEye` : CalibrationEyeSample - calibration sample for the right eye, same structure like for left eye.
+  * `status` : string - calibration status, one of the following values:
+    * `"Unknown"` - calibration was not evaluated,
+    * `"Failure"` - participants eyes were not successfuly tracked, should be retried,
+    * `"Success"` - calibration was successful,
+    * `"SuccessLeftEye"` - calibration was successful only for the left eye,
+    * `"SuccessRightEye"` - calibration was successful only for the right eye. 
 
 <!-- ### Plan5
 
