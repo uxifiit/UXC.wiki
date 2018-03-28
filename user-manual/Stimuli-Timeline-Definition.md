@@ -33,7 +33,7 @@ Each timeline step is defined with its action and completion settings. Step may 
 
 ## Timeline step definition 
 
-* `action` : StepActionSettings object - each [step type](#step-types) is defined with its type name and settings:
+* `action` : StepActionSettings object - defines [step type](#step-types) with name and settings:
   + `actionType` : string (required) - name of the timeline step.
   + other settings specific to each timeline step, see below.
 * `completion` : StepCompletionSettings object (optional) - defines how the current step can be completed:
@@ -46,13 +46,15 @@ Each timeline step is defined with its action and completion settings. Step may 
 
 Currently, these steps are supported:
 
-* [Eye Tracker Calibration](Eye-Tracker-Calibration-Step)
-* [Eye Tracker Validation](Eye-Tracker-Validation-Step)
-* [Instructions](Instructions-Step)
-* [Questionary](Questionary-Step)
+* [Eye Tracker Calibration](Eye-Tracker-Calibration-Step) 
+* [Eye Tracker Validation](Eye-Tracker-Validation-Step) *
+* [Instructions](Instructions-Step) *
+* [Questionary](Questionary-Step) *
 * [Show Desktop](Show-Desktop-Step)
 * [Launch Program](Launch-Program-Step)
 * [Fixation Filter](Fixation-Filter-Step)
+
+\* These steps are displays content to the participant and may be styled, see [Content Step Styling](Content-Step-Styling) for details.
 
 ### Example
 
