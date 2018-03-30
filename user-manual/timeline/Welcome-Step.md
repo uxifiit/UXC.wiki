@@ -90,7 +90,7 @@ Welcome step is set in the `welcome` property of the [Session Definition](Sessio
 Ignore Welcome step in the session recording by setting the `ignore` property to `true`.
 
 ```javascript
-{ // SesisonDefinition
+{ // SessionDefinition
     "welcome" : { "ignore" : true },
     // ...other SessionDefinition properties...
 }
