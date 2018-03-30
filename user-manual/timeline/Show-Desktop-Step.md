@@ -13,12 +13,32 @@ To complete the step, use the StepCompletionSettings in [Timeline step definitio
 
 ## Examples
 
-Shows desktop without minimizing currently running applications. 
+Shows desktop without minimizing currently open applications. The step is completed by pressing F10 key. 
 
 ```javascript
 {
-    "actionType": "ShowDesktop",
-    "minimizeAll": false
+    "action": {
+        "actionType": "ShowDesktop",
+        "minimizeAll": false
+    },
+    "completion": {
+        "hotkeys": [ "F10" ]
+    }
 }
 ```
 
+Shows desktop and minimizes all open applications. This step may be completed by pressing F10 key or when timeout of 5 minutes runs out. 
+
+
+```javascript
+{
+    "action": {
+        "actionType": "ShowDesktop",
+        "minimizeAll": false
+    },
+    "completion": {
+        "hotkeys": [ "F10" ],
+        "timeout": "00:05:00"
+    }
+}
+```

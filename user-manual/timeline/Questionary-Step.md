@@ -52,33 +52,36 @@ Show questionary with questions about participant:
 * Name, cannot be empty.
 * Age, constrained by the regex pattern to accept only valid age values.
 * Choice for 3 favorite colors.
+Questionary is completed by clicking on the *Submit* button, thus it is not needed to specify `completion`. 
 
 ```javascript
 {
-    "actionType": "Questionary",
-    "id": "UserDetails",   
-    "questions": [
-        {
-            "actionType": "WriteQuestionAnswer",
-            "id": "Name",
-            "question": "Your name",
-            "isRequired": true
-        },
-        {
-            "actionType": "WriteQuestionAnswer",
-            "id": "Age",
-            "question": "Your age",
-            "validAnswerRegexPattern": "[1-9][0-9]*"
-        },
-        {
-            "actionType": "ChooseQuestionAnswer",
-            "id": "Colors",
-            "question": "Choose your favorite colors (max. 2)",
-            "isRequired": true,
-            "limit": 3,
-            "answers": [ "Red", "Blue", "Green", "Black", "Yellow" ]
-        }
-    ]
+    "action": {
+        "actionType": "Questionary",
+        "id": "UserDetails",   
+        "questions": [
+            {
+                "actionType": "WriteQuestionAnswer",
+                "id": "Name",
+                "question": "Your name",
+                "isRequired": true
+            },
+            {
+                "actionType": "WriteQuestionAnswer",
+                "id": "Age",
+                "question": "Your age",
+                "validAnswerRegexPattern": "[1-9][0-9]*"
+            },
+            {
+                "actionType": "ChooseQuestionAnswer",
+                "id": "Colors",
+                "question": "Choose your favorite colors (max. 2)",
+                "isRequired": true,
+                "limit": 3,
+                "answers": [ "Red", "Blue", "Green", "Black", "Yellow" ]
+            }
+        ]
+    }
 }
 ```
 

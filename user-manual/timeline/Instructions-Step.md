@@ -26,11 +26,14 @@ Show instructions for the next stimulus and *Continue* button to leave instructi
 
 ```javascript
 {
-  "actionType": "Instructions",
-  "instructions": "Find a red circle in mix of objects on the next slide, then press F10 to continue."
-  "showContinue": true
+    "action": {
+        "actionType": "Instructions",
+        "instructions": "Find a red circle in mix of objects on the next slide, then press F10 to continue."
+        "showContinue": true
+    }
 }
 ```
+
 
 By default, Style of instructions step may be altered, for example:
 * Foreground (text) color: black
@@ -39,11 +42,16 @@ By default, Style of instructions step may be altered, for example:
 
 ```javascript
 {
-  "actionType": "Instructions",
-  "instructions": "Find a red circle in mix of objects on the next slide, then press F10 to continue."
-  "showContinue": true,
-  "foreground": "black",
-  "background": "white",
-  "fontsize": 30
+    "action": {
+        "actionType": "Instructions",
+        "instructions": "Find a red circle in mix of objects on the next slide, press F10 to continue."
+        "showContinue": false,
+        "foreground": "black",
+        "background": "white",
+        "fontsize": 30
+    },
+    "completion": {
+        "hotkeys": [ "F10" ]
+    }
 }
 ```

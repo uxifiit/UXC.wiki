@@ -1,4 +1,4 @@
-At the start of the recording session, welcome step may be displayed to describe the experiment to the participant. Session will start by clicking on the *Continue* button. Optionally, user may be prompted with set of questions to answer before the experiment can start. Welcome step is the only step defined outside of the timeline in the ession definition object. By default, it displays name of the session and button to start. `actionType` field is not required for this step. 
+At the start of the recording session, welcome step may be displayed to describe the experiment to the participant. Session will start by clicking on the *Continue* button. Optionally, user may be prompted with set of questions to answer before the experiment can start. Welcome step is the only step defined outside of the timeline in the ession definition object. By default, it displays name of the session and button to start. `actionType` field is not required for this step.
 
 ## Definition
 
