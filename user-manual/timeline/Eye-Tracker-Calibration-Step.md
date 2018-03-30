@@ -62,6 +62,8 @@ Contains information of performed calibration.
     * `"SuccessLeftEye"` - calibration was successful only for the left eye,
     * `"SuccessRightEye"` - calibration was successful only for the right eye. 
 
+
+
 <!-- ### Plan5
 
 ```

@@ -34,8 +34,38 @@ Each device required for the session recording is specified with the typecode of
 
 ## Examples
 
-Record eye tracking data, external events, keyboard events, mouse events, webcam and screencast video.
-Start the session with introduction screen with custom description, then proceed with the eye tracker calibration. After the eye tracker is calibrated, start the recording. First, show the eye tracker validation, after which let the participant work interact with applications on desktop. To stop the recording, press F10.
+Session definition template, fill-in comments with values and objects. 
+
+```javascript
+{
+    "project": /* project name */,
+    "name": /* session name */,
+    "devices": [
+         /* insert device definitions here */ 
+    ],
+    "welcome": /* welcome step definition */,
+    "preSessionSteps": [
+        /* insert session preparation steps */
+        // { "action": { "actionType": "EyeTrackerCalibration" } },
+    ],
+    "sessionSteps": [
+        /* insert session recording steps */
+        // { "action": { "actionType": "ShowDesktop" }, "completion": { "hotkeys": [ "F10" ] } },
+    ],
+    "postSessionSteps": [
+        /* insert session processing steps */
+    ]
+}
+```
+
+Example of a simple news articles reading experiment.
+
+* Record eye tracking data, external events, keyboard events, mouse events, webcam and screencast video.
+* Start the session with introduction screen with custom description, then proceed with the eye tracker calibration.
+* After the eye tracker is calibrated, start the recording.
+* First, show the eye tracker validation, after which let the participant interact with applications on desktop. To finish the experiment, press F10, which will complete the step of showing desktop. 
+* After the recording, show message to the participant.
+ 
 
 ```javascript
 {
@@ -49,19 +79,32 @@ Start the session with introduction screen with custom description, then proceed
         { "device": "WCV" }, 
         { "device": "SC" }
     ],
+    "welcome" : {
+        "description" : "In this experiment you will read news articles."
+    },
     "preSessionSteps": [
-        { "action": { "actionType": "EyeTrackerCalibration" } } 
+        { 
+            "action": { "actionType": "EyeTrackerCalibration" } 
+        } 
     ],
     "sessionSteps": [
-        { "action": { "actionType": "EyeTrackerValidation" } },
+        {
+            "action": { "actionType": "EyeTrackerValidation" } 
+        },
         { 
             "action": { "actionType": "ShowDesktop", "minimizeAll": false }, 
             "completion": { "hotkeys": [ "F10" ] } 
         }
     ],
-    "welcome" : {
-        "description" : "In this experiment you will read news websites."
-    }
+    "postSessionSteps": [
+        {
+            "aciton": {
+                "actionType": "Instructions",
+                "instructions": "Thank you for participating in the experiment." 
+            },
+            "completion": { "duration": "00:00:10" }
+        }
+    ]
 }
 ```
 

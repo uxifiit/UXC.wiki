@@ -19,3 +19,31 @@ Instructions step can be styled with additional settings, see [Content Step styl
 ## Result
 
 * `resultType : "Successful"`
+
+## Exanple
+
+Show instructions for the next stimulus and *Continue* button to leave instructions. 
+
+```javascript
+{
+  "actionType": "Instructions",
+  "instructions": "Find a red circle in mix of objects on the next slide, then press F10 to continue."
+  "showContinue": true
+}
+```
+
+By default, Style of instructions step may be altered, for example:
+* Foreground (text) color: black
+* Background color: white
+* Font size: 30
+
+```javascript
+{
+  "actionType": "Instructions",
+  "instructions": "Find a red circle in mix of objects on the next slide, then press F10 to continue."
+  "showContinue": true,
+  "foreground": "black",
+  "background": "white",
+  "fontsize": 30
+}
+```

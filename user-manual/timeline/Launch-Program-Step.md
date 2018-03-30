@@ -12,3 +12,16 @@ Any program available on the machine can be launched in the session.
 ## Result
 
 * `resultType : "Successful"`
+
+## Example
+
+Open Chrome web browser in Kiosk mode (fullscreen), navigate to the https://www.uxi.sk/ webpage.
+
+```javascript
+{
+    "actionType": "LaunchProgram",
+    "path": "c:\\Program Files (x86)\\Google\\Chrome\\Application\\chrome.exe",
+    "arguments": "https://www.uxi.sk/ --kiosk",
+    "runInBackground": false
+}
+```

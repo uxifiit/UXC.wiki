@@ -35,6 +35,7 @@ Instructions step can be styled with these additional settings, see [Content Ste
 * `fontSize` : number
   * default value: `24`
 
+
 ## Result
 
 * `resultType : "Successful"` - if the questionary was completed.
@@ -43,3 +44,65 @@ Instructions step can be styled with these additional settings, see [Content Ste
     * `answer` : string
         * For `WriteQuestionAnswer`, the participant's answer.
         * For `ChooseQuestionAnswer`, concatenated indices of selected answers, separated with comma `,`.
+
+
+## Examples
+
+Show questionary with questions about participant:
+* Name, cannot be empty.
+* Age, constrained by the regex pattern to accept only valid age values.
+* Choice for 3 favorite colors.
+
+```javascript
+{
+    "actionType": "Questionary",
+    "id": "UserDetails",   
+    "questions": [
+        {
+            "actionType": "WriteQuestionAnswer",
+            "id": "Name",
+            "question": "Your name",
+            "isRequired": true
+        },
+        {
+            "actionType": "WriteQuestionAnswer",
+            "id": "Age",
+            "question": "Your age",
+            "validAnswerRegexPattern": "[1-9][0-9]*"
+        },
+        {
+            "actionType": "ChooseQuestionAnswer",
+            "id": "Colors",
+            "question": "Choose your favorite colors (max. 2)",
+            "isRequired": true,
+            "limit": 3,
+            "answers": [ "Red", "Blue", "Green", "Black", "Yellow" ]
+        }
+    ]
+}
+```
+
+Result for this questionary with answers:
+* Name: John Locke
+* Age: 48
+* Colors: Red, Green, Yellow
+
+```javascript
+{
+    "answers": [
+        {
+            "QuestionId": "Name",
+            "Answer": "John Locke"
+        },
+        {
+            "QuestionId": "Age",
+            "Answer": "48"
+        },
+        {
+            "QuestionId": "Colors",
+            "Answer": "0,2,4"
+        }
+    ],
+    "resultType": "Successful"
+}
+```

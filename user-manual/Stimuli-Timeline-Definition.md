@@ -82,12 +82,13 @@ In addition to common properties, each step may add its own specific properties 
 
 * `step` : [TimelineStep](#timeline-step-definition) - original definition object of the executed step.
 * `startedAt` : DateTime - local timestamp when the step execution started, i.e., when it was displayed to the participant.
-* `result` - result of the executed step
+* `result` : TimelineStepResult - result of the executed step
     * `resultType` : string - how the step was completed, any of the following values: 
         * `"Successful"` - participant successfuly completed the step,
         * `"Skipped"` - step was skipped through the application UI,
         * `"Failed"` - step execution was interrupted, recording session was cancelled.
     * (optional) Result data specific to each timeline step, see *Result* section in definitions of each step, if any.
+
 
 
 <!-- ### Example
