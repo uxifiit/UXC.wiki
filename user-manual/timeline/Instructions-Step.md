@@ -20,7 +20,7 @@ Instructions step can be styled with additional settings, see [Content Step styl
 
 * `resultType : "Successful"`
 
-## Exanple
+## Example
 
 Show instructions for the next stimulus and *Continue* button to leave instructions. 
 
@@ -33,7 +33,6 @@ Show instructions for the next stimulus and *Continue* button to leave instructi
     }
 }
 ```
-
 
 By default, Style of instructions step may be altered, for example:
 * Foreground (text) color: black
