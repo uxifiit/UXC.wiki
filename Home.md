@@ -54,7 +54,7 @@ UXC allows the session recording to be controlled in 3 ways:
 * Locally, using the application user interface, or
 * Through the REST and web socket API by a 3rd party application.
 
-See [API Reference](API-Reference) section for details.
+See [Usage Examples](Usage-Examples) section for examples. See [API Reference](API-Reference) section for details about connecting your app with UXC.
 
 ## Authors
 * Martin Konopka - [@martinkonopka](https://github.com/martinkonopka)
