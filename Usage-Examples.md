@@ -6,7 +6,7 @@ Experiment session recording can be defined through the UXC application interfac
 * [Remotely controlled session recording](#remotely-controlled-session-recording)
 * [3rd party app controlled session recording](#3rd-party-app-controlled-session-recording)
 
-# Locally defined session recording
+## Locally defined session recording
 
 <p><img src="https://github.com/uxifiit/UXC/blob/master/docs/usage/recording-local.png" alt="Overview of locally defined session recording" height="120" /></p>
 
@@ -87,7 +87,7 @@ Basic local session recording on a single workstation with the stimuli timeline:
 
 
 
-# Remotely controlled session recording
+## Remotely controlled session recording
 
 <p><img src="https://github.com/uxifiit/UXC/blob/master/docs/usage/recording-remote.png" alt="Overview of remotely controlled session recording" height="300" /></p>
 
@@ -105,7 +105,7 @@ Use UXR web application to sync session definitions on multiple workstations wit
 * When a participants completes the experiment, recording data is synchronized to the UXR web application.
 * Download recording data of all participants and experiment sessions from the UXR web application for further analysis in your research. 
 
-# 3rd party app controlled session recording
+## 3rd party app controlled session recording
 
 <p><img src="https://github.com/uxifiit/UXC/blob/master/docs/usage/recording-external.png" alt="Overview of 3rd party app controlled session recording" height="200" /></p>
 
