@@ -10,7 +10,7 @@
 * [API Reference](API-Reference)
   + [Session Control](Session-Control-API)
   + [Stimuli Timeline Control](Stimuli-Timeline-Control-API)
-  + [Session Settins Access](Session-Settings-Access-API)
+  + [Session Settings Access](Session-Settings-Access-API)
   + [Recording Data Access](Recording-Data-Access-API)
   + [Devices](Devices-API)
 * Installation manual
