@@ -12,25 +12,25 @@ Before calling the API, ensure:
 
 ## REST API services 
 
-* [Session Control](Session-Control)
-    * [Get current recording details](Session-Control#get-current-recording)
-    * [Get current recording status](Session-Control#get-current-recording-status)
-    * [Get current recording identifier](Session-Control#get-current-recording-id)
-    * [Start new recording](Session-Control#start-new-recording)
-    * [Stop recording](Session-Control#stop-recording)
-* [Stimuli Timeline Control](#timeline)
-    * [Continue to the next step]()
-    * [Continue to new step]()
-* [Session Settins Access]
-    * [Read setting]
-    * [Write setting]
-* [Recording Data Access](#data)
-    * [Get most recent gaze data](#data-recent)
-    * [Read buffered gaze data](#data-buffer)
-    * [Download all raw gaze data](#data-gaze)
-    * [Download all eye movement data](#data-movement)
-* [Devices](#devices)
-    * [Get state](#devices-state)
+* [Session Control](Session-Control-API)
+    * [Get current recording details](Session-Control-API#get-current-recording-details)
+    * [Get current recording status](Session-Control-API#get-current-recording-status)
+    * [Get current recording identifier](Session-Control-API#get-current-recording-id)
+    * [Start new recording](Session-Control-API#start-new-recording)
+    * [Stop recording](Session-Control-API#stop-recording)
+* [Stimuli Timeline Control](Stimuli-Timeline-Control-API)
+    * [Continue to the next step](Stimuli-Timeline-Control-API#continue-to-next-step)
+    * [Continue to new step](Stimuli-Timeline-Control-API#continue-to-new-step)
+* [Session Settins Access](Session-Settings-Access-API)
+    * [Read setting](Session-Settings-Access-API#read-setting)
+    * [Write setting](Session-Settings-Access-API#write-setting)
+* [Recording Data Access](Recording-Data-Access-API)
+    * [Get most recent gaze data](Recording-Data-Access-API#get-most-recent-gaze-data)
+    * [Read buffered gaze data](Recording-Data-Access-API#read-buffered-gaze-data)
+    * [Download all raw gaze data](Recording-Data-Access-API#download-all-raw-gaze-data)
+    * [Download all eye movement data](Recording-Data-Access-API#download-all-eye-movement-data)
+* [Devices](Devices-API)
+    * [Get state](Devices-API#get-state)
 
 
 ## SignalR methods
@@ -47,25 +47,21 @@ Before calling the API, ensure:
 Each REST API service is described with this template:
 
 ```
-# Title
+## Title
 
 **<HTTP METHOD>** <ROUTE>
 
 <Description>
 
-(## Parameters
-<List of parameters in ROUTE>
-)? 
-
-(## Request
-<Accepted request body for POST requests>
+(### Request
+<PARAMETERS LIST, ACCEPTED REQUEST BODY FOR POST REQUESTS>
 )?
 
-## Response
-* <Response type and possible values.>
+### Response
+* <RESPONSE TYPE AND POSSIBLE VALUES>
 
-## Examples
-<Examples with curl, request and response samples>
+### Examples
+<EXAMPLE CURL CALLS WITH SAMPLE RESPONSES>
 ```
 
 ## Session Definition used in API examples
