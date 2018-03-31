@@ -21,7 +21,7 @@ Before calling the API, ensure:
 * [Stimuli Timeline Control](Stimuli-Timeline-Control-API)
     * [Continue to the next step](Stimuli-Timeline-Control-API#continue-to-next-step)
     * [Continue to new step](Stimuli-Timeline-Control-API#continue-to-new-step)
-* [Session Settins Access](Session-Settings-Access-API)
+* [Session Settings Access](Session-Settings-Access-API)
     * [Read setting](Session-Settings-Access-API#read-setting)
     * [Write setting](Session-Settings-Access-API#write-setting)
 * [Recording Data Access](Recording-Data-Access-API)
