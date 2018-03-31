@@ -7,13 +7,17 @@
   + [Devices and recording data](Devices-and-Recording-Data-Description)
   + [Upload recording to UXR](Upload-Recording-to-UXR)
   + [App configuration](App-configuration)
-* API Reference
-  + [Access data during recording](Access-Data-during-Recording)
+* [API Reference](API-Reference)
+  + [Session Control](Session-Control-API)
+  + [Stimuli Timeline Control](Stimuli-Timeline-Control-API)
+  + [Session Settins Access](Session-Settings-Access-API)
+  + [Recording Data Access](Recording-Data-Access-API)
+  + [Devices](Devices-API)
 * Installation manual
   + [Firewall setup](Firewall-Setup)
   + [HTTPS localhost](Enabling-HTTPS-for-Localhost)
 * Contributing
   + [Build](How-to-Build)
-* [Project documentation](project-documentation)
+* [Project documentation](Project-Documentation)
   + [Architecture](architecture)
   + [Extension points](extension-points)
