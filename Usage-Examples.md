@@ -2,9 +2,13 @@ UXC is designed to give us more freedom in conducting user studies both in multi
 
 Experiment session recording can be defined through the UXC application interface or by supplying Session Definition JSON file. See User Manual - [Session Recording Definition](Session-Recording-Definition) and [Stimuli timeline steps definition](stimuli-timeline-definition) sections for reference. 
 
-### Locally defined session recording
+* [Locally defined session recording](#locally-defined-session-recording)
+* [Remotely controlled session recording](#remotely-controlled-session-recording)
+* [3rd party app controlled session recording](#3rd-party-app-controlled-session-recording)
 
-<img src="/img/recording-local.png" alt="Overview of locally defined session recording" />
+# Locally defined session recording
+
+<p><img src="https://github.com/uxifiit/UXC/blob/master/docs/usage/recording-local.png" alt="Overview of locally defined session recording" height="120" /></p>
 
 Basic local session recording on a single workstation with the stimuli timeline:
 
@@ -76,16 +80,16 @@ Basic local session recording on a single workstation with the stimuli timeline:
 
 * Open the Session Definition JSON file in the UXC app.
 
-<img src="/img/recording-local-import.png" alt="Import Session Definition in the UXC" />
+<p><img src="https://github.com/uxifiit/UXC/blob/master/docs/usage/recording-local-import.png" alt="Import Session Definition in the UXC" height="250" /></p>
 
 * Invite participant to the experiment and start the recording - participants follow steps on the stimuli timeline. 
 * After the recording, take the session data for further analysis in your research. 
 
 
 
-### Remotely controlled session recording
+# Remotely controlled session recording
 
-<img src="/img/recording-remote.png" alt="Overview of remotely controlled session recording" />
+<p><img src="https://github.com/uxifiit/UXC/blob/master/docs/usage/recording-remote.png" alt="Overview of remotely controlled session recording" height="300" /></p>
 
 Use UXR web application to sync session definitions on multiple workstations with the UXC client:
 
@@ -101,9 +105,9 @@ Use UXR web application to sync session definitions on multiple workstations wit
 * When a participants completes the experiment, recording data is synchronized to the UXR web application.
 * Download recording data of all participants and experiment sessions from the UXR web application for further analysis in your research. 
 
-### 3rd party app controlled session recording
+# 3rd party app controlled session recording
 
-<img src="/img/recording-external.png" alt="Overview of 3rd party app controlled session recording" />
+<p><img src="https://github.com/uxifiit/UXC/blob/master/docs/usage/recording-external.png" alt="Overview of 3rd party app controlled session recording" height="200" /></p>
 
 A 3rd party application, e.g., a web application or desktop application may trigger session recording through the local API:
 
