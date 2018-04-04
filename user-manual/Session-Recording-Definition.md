@@ -1,5 +1,8 @@
 Session recording may be defined through the application user interface, or by supplying Session Definition JSON. This JSON definition can be imported using the UXC app UI, local REST API or retrieved from the UXR management application.
 
+<p><img src="https://github.com/uxifiit/UXC/blob/master/docs/usage/sessions-ui.png" alt="Session Control UI" /></p>
+
+
 ## Session definition JSON structure
 
 Every session recording is defined with the Session Definition object. 
