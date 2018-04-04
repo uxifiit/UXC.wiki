@@ -38,6 +38,8 @@ Before calling the API, ensure:
 
 ## SignalR hubs
 
+TBA
+
 ## Entities
 
 * [GazeData](API-Entities#GazeData)
