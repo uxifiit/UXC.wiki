@@ -35,7 +35,7 @@ These types available of stimuli are provided for playback during the session re
 * Questionary with write or choose answer questions
 * Show desktop
 * Launch program
-* Introduction into experiment
+* Welcome - Introduction into experiment
 
 Session recording timeline is segmented into three subsequences:
 

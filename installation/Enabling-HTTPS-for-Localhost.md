@@ -61,4 +61,4 @@ https://+:55554
 https://localhost.mydomain.com:55554/
 ```
 
-10. Use this fake URI address in your client applications to call UXC API, if your website uses HTTPS.
+10. Use this fake URI address in your applications to call the UXC API.

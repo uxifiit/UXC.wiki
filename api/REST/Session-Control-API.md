@@ -1,6 +1,6 @@
 * [Get current recording details](#get-current-recording-details)
 * [Get current recording status](#get-current-recording-status)
-* [Get current recording identifier](#get-current-recording-id)
+* [Get current recording identifier](#get-current-recording-identifier)
 * [Start new recording](#start-new-recording)
 * [Stop recording](#stop-recording)
 
@@ -15,7 +15,7 @@ Returns details about the current recording, if it is running, including:
 * Current step of the recording.
 * Session Definition used to start the recording
 
-### Parameters
+### Request
  
 * Parameters: None.
 * Body: None. 
@@ -29,7 +29,7 @@ Returns details about the current recording, if it is running, including:
 **Example 1:** Session recording is running and was started from the example session definition.
 
 ```
-curl -X GET http://localhost:55555/api/session/recording/ 
+$ curl -X GET http://localhost:55555/api/session/recording/ 
 
 {
     "id": "2018-03-31T04_03_11",
@@ -45,7 +45,7 @@ curl -X GET http://localhost:55555/api/session/recording/
 **Example 2:** No session recording is running. 
 
 ```
-curl -X GET http://localhost:55555/api/session/recording/ 
+$ curl -X GET http://localhost:55555/api/session/recording/ 
 
 null
 ```
@@ -56,7 +56,7 @@ null
 
 Returns only the status of the current recording, if it is running. If no recording is running, informs about no recording running. 
 
-### Parameters
+### Request
 
 * Parameters: None.
 * Body: None. 
@@ -70,7 +70,7 @@ Returns only the status of the current recording, if it is running. If no record
 Session recording is running and was started from the example session definition.
 
 ```
-curl -X GET http://localhost:55555/api/session/recording/status
+$ curl -X GET http://localhost:55555/api/session/recording/status
 
 "Running"
 ```
@@ -83,7 +83,7 @@ curl -X GET http://localhost:55555/api/session/recording/status
 
 Returns only the identifier of the current recording, if it is running. If no recording is running, returns null. Identifier is used for accessing data during and after the recording. 
 
-### Parameters
+### Request
 
 * Parameters: None.
 * Body: None. 
@@ -97,7 +97,7 @@ Returns only the identifier of the current recording, if it is running. If no re
 Session recording is running and was started from the example session definition.
 
 ```
-curl -X GET http://localhost:55555/api/session/recording/id 
+$ curl -X GET http://localhost:55555/api/session/recording/id 
 
 "2018-03-31T04_03_11"
 ```
@@ -123,10 +123,10 @@ Starts a new session recording from the definition sent in the request. If anoth
 Start new recording with sample session definttion.
 
 ```
-curl -X POST \ 
-     -H 'Content-Type: application/json' \
-     --data '{ /* Session Definition JSON */ }'
-     http://localhost:55555/api/session/recording/open
+$ curl -X POST \ 
+       -H 'Content-Type: application/json' \
+       --data '{ /* Session Definition JSON */ }'
+       http://localhost:55555/api/session/recording/open
 
 {
     "id": "2018-03-31T04_03_11",
@@ -157,7 +157,7 @@ Empty.
 ### Examples
 
 ```
-curl -X POST \
-    --data '' \
-    http://localhost:55555/api/session/recording/clear
+$ curl -X POST \
+       --data '' \
+       http://localhost:55555/api/session/recording/clear
 ```

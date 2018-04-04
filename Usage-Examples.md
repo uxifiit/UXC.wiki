@@ -83,8 +83,8 @@ Basic local session recording on a single workstation with the stimuli timeline:
 <p><img src="https://github.com/uxifiit/UXC/blob/master/docs/usage/recording-local-import.png" alt="Import Session Definition in the UXC" height="250" /></p>
 
 * Invite participant to the experiment and start the recording - participants follow steps on the stimuli timeline. 
+* Session recording data is stored locally in the app local data folder. 
 * After the recording, take the session data for further analysis in your research. 
-
 
 
 ## Remotely controlled session recording
@@ -105,6 +105,7 @@ Use UXR web application to sync session definitions on multiple workstations wit
 * When a participants completes the experiment, recording data is synchronized to the UXR web application.
 * Download recording data of all participants and experiment sessions from the UXR web application for further analysis in your research. 
 
+
 ## 3rd party app controlled session recording
 
 <p><img src="https://github.com/uxifiit/UXC/blob/master/docs/usage/recording-external.png" alt="Overview of 3rd party app controlled session recording" height="200" /></p>
@@ -116,11 +117,13 @@ A 3rd party application, e.g., a web application or desktop application may trig
 * The website will connect to the UXC through the local API and will start the session recording. 
 
 ```
-curl -X POST \ 
-     -H 'Content-Type: application/json' \
-     --data '{ /* Session Definition JSON */ }'
-     http://localhost:55555/api/session/recording/open
+$ curl -X POST \ 
+       -H 'Content-Type: application/json' \
+       --data '{ /* Session Definition JSON */ }'
+       http://localhost:55555/api/session/recording/open
 ```
 
 * Participant uses your application during the experiment which controls the session recording.
 * After the recording, take the session data for further analysis in your research (may be uploaded to the UXR, if available, as well).
+
+See [API Reference](API-Reference) section for details.

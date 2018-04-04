@@ -15,31 +15,33 @@ Before calling the API, ensure:
 * [Session Control](Session-Control-API)
     * [Get current recording details](Session-Control-API#get-current-recording-details)
     * [Get current recording status](Session-Control-API#get-current-recording-status)
-    * [Get current recording identifier](Session-Control-API#get-current-recording-id)
+    * [Get current recording identifier](Session-Control-API#get-current-recording-identifier)
     * [Start new recording](Session-Control-API#start-new-recording)
     * [Stop recording](Session-Control-API#stop-recording)
 * [Stimuli Timeline Control](Stimuli-Timeline-Control-API)
     * [Continue to the next step](Stimuli-Timeline-Control-API#continue-to-next-step)
     * [Continue to new step](Stimuli-Timeline-Control-API#continue-to-new-step)
-* [Session Settings Access](Session-Settings-Access-API)
-    * [Read setting](Session-Settings-Access-API#read-setting)
-    * [Write setting](Session-Settings-Access-API#write-setting)
+* [Session Settings](Session-Settings-API)
+    * [Read setting](Session-Settings-API#read-setting)
+    * [Write setting](Session-Settings-API#write-setting)
 * [Recording Data Access](Recording-Data-Access-API)
     * [Get most recent gaze data](Recording-Data-Access-API#get-most-recent-gaze-data)
+    <!-- 
     * [Read buffered gaze data](Recording-Data-Access-API#read-buffered-gaze-data)
     * [Download all raw gaze data](Recording-Data-Access-API#download-all-raw-gaze-data)
-    * [Download all eye movement data](Recording-Data-Access-API#download-all-eye-movement-data)
+    * [Download all eye movement data](Recording-Data-Access-API#download-all-eye-movement-data) 
+    -->
 * [Devices](Devices-API)
-    * [Get state](Devices-API#get-state)
+    * [Get states of all devices](Devices-API#get-state-of-all-devices)
+    * [Get state of a single device](Devices-API#get-state-of-a-single-device)
 
 
-## SignalR methods
+## SignalR hubs
 
 ## Entities
 
-* [Classes](#classes)
-    * [GazeData](#classes-gaze)
-    * [EyeMovement](#classes-movement)
+* [GazeData](API-Entities#GazeData)
+* [EyeMovement](API-Entities#EyeMovement)
 
 
 ### REST Service definition template
@@ -68,9 +70,9 @@ Each REST API service is described with this template:
 
 ```javascript
 {
-    "project" : "News reading experiment",
-    "name" : "Pilot session",
-    "devices" : [
+    "project": "News reading experiment",
+    "name": "Pilot session",
+    "devices": [
         { "device": "ET" }, 
         { "device": "EXTEV" },
         { "device": "KB" }, 
@@ -78,8 +80,16 @@ Each REST API service is described with this template:
         { "device": "WCV" }, 
         { "device": "SC" }
     ],
-    "welcome" : {
-        "description" : "In this experiment you will read news articles.\nTry to identify public opinion about the recent events."
+    "welcome": {
+        "description": "In this experiment you will read news articles.\nTry to identify public opinion about the recent events."
+        "id": "User",
+        "questions": [
+            {
+                "actionType": "WriteQuestionAnswer",
+                "id": "Name",
+                "isRequired": true
+            }
+        ]
     },
     "preSessionSteps": [
         { 

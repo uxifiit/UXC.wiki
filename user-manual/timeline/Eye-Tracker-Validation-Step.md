@@ -1,4 +1,4 @@
-Display point sequence animation to focus participant's attention to predefined locations on screen. The point animation is similar to the [Eye Tracker Calibration step](Eye-Tracker-Calibration-Step). The default 9-point plan consists of 9 combinations of `{ 0.1, 0.5, 0.9 }` values from the top left to the bottom right locations on the screen:
+Display a point sequence animation to focus participant's attention to predefined locations on screen. The point animation is similar to the [Eye Tracker Calibration step](Eye-Tracker-Calibration-Step). The default 9-point plan consists of 9 combinations of `{ 0.1, 0.5, 0.9 }` values from the top left to the bottom right locations on the screen:
 
 ```javascript
 [ 0.1, 0.1 ], [ 0.1, 0.5 ], [ 0.1, 0.9 ], 

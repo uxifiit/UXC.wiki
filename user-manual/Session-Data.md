@@ -1,4 +1,4 @@
-For each completed session recording, set of data files are stored in the local app data folder, individually for each session, and can also be accessed through the application UI:
+For each completed session recording, a set of data files is stored in the local app data folder, individually for each session, and can also be accessed through the application UI:
 
 ``` 
 C:\Users\<username>\AppData\Local\UXC\recording\<session identifier>\
@@ -114,7 +114,6 @@ Session settings may also be accessed through the app REST API.
 ### Example
 
 Session settings with questionary `User` and questions `Name` and `Age`.
-
 
 ```javascript
 {
