@@ -83,7 +83,7 @@ Each REST API service is described with this template:
         { "device": "SC" }
     ],
     "welcome": {
-        "description": "In this experiment you will read news articles.\nTry to identify public opinion about the recent events."
+        "description": "In this experiment you will read news articles.\nTry to identify public opinion about the recent events.",
         "id": "User",
         "questions": [
             {
