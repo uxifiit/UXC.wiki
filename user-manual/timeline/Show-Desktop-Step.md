@@ -5,7 +5,7 @@ To complete the step, use the StepCompletionSettings in [Timeline step definitio
 ## Definition 
 
 * `actionType : "ShowDesktop"` (required)
-* `minimizeAll` : boolean - if set to `true`, all running applications are minimzed before showing the desktop to the participant. This setting does not apply to the UXC application window, which is hidden in tray during the recording by default. 
+* `minimizeAll` : boolean - if set to `true`, all running applications are minimzed before showing the desktop to the participant. Default value is `false`. The UXC application window is hidden in the tray during the session recording by default, irrespective to this setting.
 
 ## Result 
 
@@ -27,7 +27,7 @@ Shows desktop without minimizing currently open applications. The step is comple
 }
 ```
 
-Shows desktop and minimizes all open applications. This step may be completed by pressing F10 key or when timeout of 5 minutes runs out. 
+Shows desktop and minimizes all open applications. This step may be completed by pressing F10 key or when the 5 minutes timeout runs out. 
 
 
 ```javascript
