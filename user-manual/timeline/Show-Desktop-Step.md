@@ -34,7 +34,7 @@ Shows desktop and minimizes all open applications. This step may be completed by
 {
     "action": {
         "actionType": "ShowDesktop",
-        "minimizeAll": false
+        "minimizeAll": true
     },
     "completion": {
         "hotkeys": [ "F10" ],
