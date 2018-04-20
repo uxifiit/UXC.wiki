@@ -12,7 +12,7 @@ The eye tracker calibration step consists of these steps:
 * `actionType : "EyeTrackerCalibration"` (required)
 * `customPlan` : Point[] (optional) - custom sequence of calibration points. Each point is normalized value of the screen resolution, e.g., center point is `[ 0.5, 0.5 ]`. Specifying the custom plan overrides the default 9-point plan. Points may be defined in 2 ways, e.g, for *(0.4, 0.3)* point: 
     * As a tuple `[ 0.4, 0.3 ]`, or
-    * As a Point object `{ x : 0.4, y : 0.3 }`
+    * As a Point object `{ "x" : 0.4, "y" : 0.3 }`
 
 ## Result
 
@@ -32,7 +32,7 @@ The default calibration plan is the 9-point plan:
 ]
 ```
 
-This plan results in the following point animation, starting in the top left corner. Default plan may be overriden with custom plan using the `customPlan` property in step definition.
+This plan results in the following point animation, starting in the top left corner. Default plan may be overriden with custom plan using the `customPlan` property in the step definition.
 
 ```
 [*]      *       *

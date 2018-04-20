@@ -19,7 +19,7 @@ These devices and event sources are supported for data collection:
 
 * Tobii Pro eye trackers - using the [Tobii Pro SDK](http://developer.tobiipro.com/) - Tobii X2-60 and TX300 were tested,
 * Webcam video and audio recording - using the [FFmpeg](https://www.ffmpeg.org/) binary,
-* Screencast video recording - using the [UScreenCapture](http://www.umediaserver.net/umediaserver/download.html) utility and ffmpeg binary,
+* Screencast video recording - using the [UScreenCapture](http://www.umediaserver.net/umediaserver/download.html) utility and FFmpeg binary,
 * Keyboard and mouse events logging - using the Windows API hooks,
 * External events logging - using the locally hosted REST API and websockets with [ASP.NET SignalR](https://www.asp.net/signalr).
 
