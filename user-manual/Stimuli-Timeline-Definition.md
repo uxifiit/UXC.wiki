@@ -54,7 +54,7 @@ Currently, these steps are supported:
 * [Launch Program](Launch-Program-Step)
 * [Fixation Filter](Fixation-Filter-Step)
 
-\* These steps are displays content to the participant and may be styled, see [Content Step Styling](Content-Step-Styling) for details.
+\* These steps displays content to the participant and may be styled, see [Content Step Styling](Content-Step-Styling) for details.
 
 ### Example
 

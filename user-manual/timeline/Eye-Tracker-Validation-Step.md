@@ -24,9 +24,9 @@ Any custom sequence may defined in the definition which will overwrite default 9
 ## Definition
 
 * `actionType : "EyeTrackerValidation"` (required)
-* `points` : Point[] (optional) - custom point sequence, if null or empty, the default 9-plan is used. Points may be defined in 2 ways, e.g, for *(0.4, 0.3)* location: 
+* `points` : Point2D[] (optional) - custom point sequence, if null or empty, the default 9-plan is used. Points may be defined in 2 ways, e.g, for *(0.4, 0.3)* location: 
     * As a tuple `[ 0.4, 0.3 ]`
-    * As a Point object `{ x : 0.4, y : 0.3 }`
+    * As a Point2D object `{ x : 0.4, y : 0.3 }`
 * `pointDuration` : TimeSpan (optional) - how long the point stays on the location.
     * default: `00:00:02`
 * `movementDuration` : TimeSpan (optional) - duration of the movement animation. 
@@ -50,7 +50,7 @@ Contains detailed information about point sequence animation.
 
 * `resultType` - `"Successful"`, if the sequence completed; `"Skipped"`, if step timeout expired or hotkey was pressed; otherwise, `"Failed"`.  
 * `points` : PointDisplayTime[] - array of objects with points and timestamps. Each object contains:
-    * `point` : Point - validation point location, as defined in the step definition.
+    * `point` : Point2D - validation point location, as defined in the step definition.
     * `startTime` : DateTime - local timestamp when the point was displayed on the target location.
     * `endTime` : DateTime - local timestamp when the point started animating to other location.
 

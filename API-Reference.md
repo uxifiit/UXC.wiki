@@ -50,25 +50,16 @@ TBA
 
 Each REST API service is described with this template:
 
-```
-## Title
-
-**<HTTP METHOD>** <ROUTE>
-
-<Description>
-
-(### Request
-<PARAMETERS LIST, ACCEPTED REQUEST BODY FOR POST REQUESTS>
-)?
-
-### Response
-* <RESPONSE TYPE AND POSSIBLE VALUES>
-
-### Examples
-<EXAMPLE CURL CALLS WITH SAMPLE RESPONSES>
-```
+* Title
+* HTTP Method, API route
+* Description
+* (optional) Request definition - parameters list and accepted request body for POST requests
+* Reponse definition - response type and possible values
+* Example CURL calls with sample responses 
 
 ## Session Definition used in API examples
+
+For example CURL calls we use this sample session definition.
 
 ```javascript
 {

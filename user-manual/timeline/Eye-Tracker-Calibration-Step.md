@@ -10,9 +10,9 @@ The eye tracker calibration step consists of these steps:
 ## Definition 
 
 * `actionType : "EyeTrackerCalibration"` (required)
-* `customPlan` : Point[] (optional) - custom sequence of calibration points. Each point is normalized value of the screen resolution, e.g., center point is `[ 0.5, 0.5 ]`. Specifying the custom plan overrides the default 9-point plan. Points may be defined in 2 ways, e.g, for *(0.4, 0.3)* point: 
+* `customPlan` : Point2D[] (optional) - custom sequence of calibration points. Each point is normalized value of the screen resolution, e.g., center point is `[ 0.5, 0.5 ]`. Specifying the custom plan overrides the default 9-point plan. Points may be defined in 2 ways, e.g, for *(0.4, 0.3)* point: 
     * As a tuple `[ 0.4, 0.3 ]`, or
-    * As a Point object `{ "x" : 0.4, "y" : 0.3 }`
+    * As a Point2D object `{ "x" : 0.4, "y" : 0.3 }`
 
 ## Result
 
@@ -49,10 +49,10 @@ This plan results in the following point animation, starting in the top left cor
 Contains information of performed calibration. 
 
 * `points` : CalibrationPointResult[] - array of calibration point results, each contains:
-  * `truePosition` : Point - original location of calibration point from plan
+  * `truePosition` : Point2D - original location of calibration point from plan
   * `samples` : CalibrationSample[] - array of calibration samples from the eye tracker, each contains:
     * `leftEye` : CalibrationEyeSample - calibration sample for the left eye.
-        * `point` : Point - normalized gaze point.
+        * `point` : Point2D - normalized gaze point.
         * `status` : string - one of the following values: `"ValidAndUsedInCalibration"`, `"ValidButNotUsedInCalibration"`, or `"FailedOrInvalid"`.
     * `rightEye` : CalibrationEyeSample - calibration sample for the right eye, same structure like for left eye.
   * `status` : string - calibration status, one of the following values:
