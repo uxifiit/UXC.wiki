@@ -1,6 +1,8 @@
+**Code:** ME
+
 Mouse events are recorded with the Windows API hook. 
 
-## Recording Data
+## Recording data
 
 Each mouse event represents *move*, button event, or wheel scroll.
 

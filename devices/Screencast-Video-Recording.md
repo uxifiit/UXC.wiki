@@ -26,6 +26,7 @@ App configuration example:
 [Devices.Streamers.Screencast]
 DeviceName = UScreenCapture
 AutoSelectDevice = False
+Extension = mp4
 ```
 
 Session configuration example in Session Definition JSON object:

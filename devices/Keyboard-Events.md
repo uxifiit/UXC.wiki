@@ -1,6 +1,8 @@
+**Code:** KB
+
 Keyboard events are recorded using the Windows API hook. This data source should not be used if participants type their private information during the recording.
 
-## Recording Data
+## Recording data
 
 Each keyboard event may represent key *press*, pushing the key *down*, or releasing the key to go *up*. 
 

@@ -1,3 +1,5 @@
+**Code:** ET
+
 Eye tracker device in UXC provides control of Tobii Pro remote eye trackers. It uses [Tobii Pro SDK](https://www.nuget.org/profiles/TobiiProSDK) NuGet packages for communicating with the Tracker. Tobii Pro TX300 and X2-60 devices were tested.
 
 * [Simulator](#simulator)
@@ -15,19 +17,19 @@ If no eye tracker is available, you can simulate gaze positions with mouse curso
 ## Configuration
 
 * App configuration - section `[Devices.EyeTracker]`
-    + `SelectedDriver` : `Tobii Pro` or `Simulator` - specifies which driver to use for eye tracker device. 
+    + `SelectedDriver` = `Tobii Pro` or `Simulator` - specifies which driver to use for eye tracker device. 
 
-```
+```ini
 [Devices.EyeTracker]
 SelectedDriver = Tobii Pro
 ```
 
-## Recording Setup
+## Recording setup
 
 Before recording, the eye tracker should be calibrated for participant. Use [Stimuli timeline](Stimuli-Timeline-Definition) steps specific to eye tracker for [calibration](Eye-Tracker-Calibration-Step) and [validation](Eye-Tracker-Validation-Step), if eye tracker is used in your recording. 
 
 
-## Recording Data 
+## Recording data 
 
 Recording data contains raw gaze data returned by the tracker in [GazeData](#GazeData) object, which reflects original Tobii Pro gaze data structures. 
 
@@ -79,7 +81,7 @@ Enumerated value of single eye data validity. Only samples with value of `Valid`
 * `Unknown`
 
 
-## Recording Log
+## Recording log
 
 Eye tracker device logs following data during the recording. This log can be found in the session recording data in `ET_log.json` file.
 

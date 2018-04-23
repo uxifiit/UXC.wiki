@@ -42,7 +42,7 @@ Each device may support configuration from two sources:
 * App configuration - configured in the configuration files in the application installation folder.
 * Session configuration - configured in the session definition, specific for each session recording.
 
-    * `device` : string (enum) - device type code, one of the following values: 
+    * `device` : string (enum) - [device type code](#Device-types), one of the following values: 
         * `"ET"` - [Eye tracker](Eye-Tracker-Device)
         * `"EXTEV"` - [External events](External-Events-Source)
         * `"KB"` - [Keyboard events](Keyboard-Events)
@@ -61,7 +61,8 @@ Each device may support configuration from two sources:
         {
             "device" : "WCV",
             "configuration": { "preset" : "HD" }
-        } 
+        },
+        // ... other devices 
     ],
     // ... other SessionDefinition settings
 }
