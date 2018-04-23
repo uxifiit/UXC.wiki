@@ -28,6 +28,7 @@
   + [Session Settings](Session-Settings-API)
   + [Recording Data Access](Recording-Data-Access-API)
   + [Devices](Devices-API)
+  + [External Events Recording](External-Events-Recording-API)
 * Installation Manual
   + [Firewall Setup](Firewall-Setup)
   + [HTTPS localhost](Enabling-HTTPS-for-Localhost)
