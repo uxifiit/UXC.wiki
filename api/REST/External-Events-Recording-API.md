@@ -1,3 +1,5 @@
+This API is available during the session recording and only if External Events (EXTEV) device was included in the session definition.
+
 * [External Event JSON object definition](#External-Event-JSON)
 * [Send event](#send-event)
 * [Send many events](#send-many-events)
