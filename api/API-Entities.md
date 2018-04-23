@@ -1,8 +1,18 @@
-### GazeData
+* [GazeData](#GazeData)
+   + [EyeGazeData](#EyeGazeData)
+   + [GazeDataValidity](#GazeDataValidity)
+   + [EyeGazeDataValidity](#EyeGazeDataValidity)
+* [EyeMovement](#EyeMovement)
+   + [SingleEyeGazeData](#SingleEyeGazeData)
+   + [EyeVelocity](#EyeVelocity)
+* [Examples](#Examples)
+
+
+## GazeData
 
 Data structure containing raw gaze data from eye tracker.
 
-* `trackerTicks` :  unsigned long number - Eye tracker timestamp ticks of the current sample.
+* `trackerTicks` : long number - Eye tracker timestamp ticks of the current sample.
 * `validity` : [GazeDataValidity](#gazedatavalidity) - validity code of the eyes tracked by the tracker.
 * `leftEye` : [EyeGazeData](#eyegazedata) - gaze data for the left eye.
 * `rightEye` : [EyeGazeData](#eyegazedata) - gaze data for the right eye.
@@ -44,25 +54,25 @@ Enumerated value of single eye data validity. Only samples with value of `Valid`
 * `Unknown`
 
 
-### EyeMovement
+## EyeMovement
 
 Data structure containing data of an eye movement - fixation, saccade or unknown movement. Each movement sample contains single eye data samples belonging to the movement and average sample.
 
 * `samples` : [EyeVelocity](#eyevelocity)[] - array of data samples belonging to the movement with velocities.
 * `startTime` : TimeSpan - start time of the eye movement. 
 * `startTimeTrackerTicks` : long - start time in the tracker ticks.
-* `endTime` : TimeSpan
-* `endTrackerTicks` : long
+* `endTime` : TimeSpan - end time of the eye movement.
+* `endTrackerTicks` : long - end time in the tracker ticks.
 * `duration` : TimeSpan - duration of the eye movement.
 * `position` : Point2D - average coordinates of the gaze position on the screen.
 * `averageSample` : [SingleEyeGazeData](#singleeyegazedata) - average data sample of this movement.
 * `movementType` : EyeMovementType - one of the following values:
-    + `Fixation`, - movement is a fixation.  
+    + `Fixation` - movement is a fixation.  
     + `Saccade` - movement is a saccade, `position` and `averageSample` contain irrelevant information.
     + `Unknown` - `samples` are invalid or the fixation was very short, e.g., invalid samples due to blinks. 
 
 
-### SingleEyeGazeData 
+## SingleEyeGazeData 
 
 Similar to the [EyeGazeData](#eyegazedata), contains gaze data about the single eye, but also contains `trackerTicks` and `timestamp` fields.
 
@@ -75,7 +85,7 @@ Contains measured velocity of the eye single eye.
 * `eyeGazeData` : [SingleEyeGazeData](#singleeyegazedata) object.
 
 
-### Examples
+## Examples
 
 GazeData
 

@@ -1,7 +1,9 @@
+
+
 ## Recording Data
 
-* `timestamp` : DateTime
-* `eventType` : MouseEventType, one of the following values:
+* `Timestamp` : DateTime
+* `EventType` : MouseEventType, one of the following values:
     + `"Move"`
     + `"Click"`
     + `"ButtonUp"`
@@ -10,10 +12,10 @@
     + `"Wheel"`
     + `"DragStart"`
     + `"DragFinish"`
-* `button` : MouseButton
-* `delta` : int
-* `x` : int
-* `y` : int
+* `Button` : MouseButton
+* `Delta` : int
+* `X` : int
+* `Y` : int
 
 [MouseEventData class definition](https://github.com/uxifiit/UXC/blob/master/src/core/UXC.Core.Data/Input/MouseEventData.cs)
 

@@ -5,7 +5,7 @@ Following possible data sources are supported in UXC:
 * Keyboard and mouse events logging - using the Windows API hooks,
 * External events logging - using the locally hosted REST API and websockets with [ASP.NET SignalR](https://www.asp.net/signalr).
 
-## Device type code
+## Device types
 
 Each devices has assigned its own type code. This is used throughout session definition, session recording data, API and elsewhere.
 Currently used type codes:

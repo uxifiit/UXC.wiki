@@ -1,14 +1,20 @@
-
+Any external application used during the session recording by participant can provide events occurred during the experiment.
+External events data source must be selected in the session devices to include external events in session recording. 
 
 ## Recording Data
 
-* `timestamp` : DateTime
-* `source` : string
-* `eventName` : string
-* `eventData` : string
-* `validTill` : DateTime (optional)
+* `Timestamp` : DateTime - Timestamp when the event was received.
+* `Source` : string - Name of the external application where the event ocurred.
+* `EventName` : string - Name of the event, defined by the external application.
+* `EventData` : JSON string (optional) - Additional data about the event serialized in JSON string. 
+* `ValidTill` : DateTime (optional) - End of event validity.
 
 [ExternalEventData class definition](https://github.com/uxifiit/UXC/blob/master/src/core/UXC.Core.Data/ExternalEventData.cs)
 
 ## API
 
+Recording of external events are provided to an application through the local API, with both REST services and SignalR hub.
+See [External Events Recording API](External-Events-Recording-API) for API reference.
+<!-- See [API Reference](API-Reference) for introduction into the UXC API.  -->
+
+**Note:** All API services receives [External Event JSON object](API-Entities#External-Event), which is a bit different to the resulting [Recording Data](#Recording-Data). 

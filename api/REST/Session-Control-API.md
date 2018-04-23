@@ -125,7 +125,7 @@ Start new recording with sample session definttion.
 ```
 $ curl -X POST \ 
        -H 'Content-Type: application/json' \
-       --data '{ /* Session Definition JSON */ }'
+       --data '{ /* Session Definition JSON */ }' \
        http://localhost:55555/api/session/recording/open
 
 {
