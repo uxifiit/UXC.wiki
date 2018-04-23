@@ -34,6 +34,9 @@ Before calling the API, ensure:
 * [Devices](Devices-API)
     * [Get states of all devices](Devices-API#get-state-of-all-devices)
     * [Get state of a single device](Devices-API#get-state-of-a-single-device)
+* [External Events Recording](External-Events-Recording-API)
+    * [Send event](External-Events-Recording-API#Send-event)
+    * [Send many events](External-Events-Recording-API#Send-many-events)
 
 
 ## SignalR hubs
