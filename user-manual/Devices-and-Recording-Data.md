@@ -9,13 +9,13 @@ Following possible data sources are supported in UXC:
 
 Each devices has assigned its own type code. This is used throughout session definition, session recording data, API and elsewhere.
 Currently used type codes:
-    * **ET** - [Eye tracker](Eye-Tracker-Device)
-    * **EXTEV** - [External events](External-Events-Source)
-    * **KB** - [Keyboard events](Keyboard-Events)
-    * **ME** - [Mouse events](Mouse-Events)
-    * **WCA** - [Webcam audio recording](Webcam-Audio-Recording)
-    * **WCV** - [Webcam video recording](Webcam-Audio-Recording)
-    * **SC** - [Screencast video recording](Screencast-Video-Recording)
+* **ET** - [Eye tracker](Eye-Tracker-Device)
+* **EXTEV** - [External events](External-Events-Source)
+* **KB** - [Keyboard events](Keyboard-Events)
+* **ME** - [Mouse events](Mouse-Events)
+* **WCA** - [Webcam audio recording](Webcam-Audio-Recording)
+* **WCV** - [Webcam video recording](Webcam-Audio-Recording)
+* **SC** - [Screencast video recording](Screencast-Video-Recording)
 
 ## Device states
 
