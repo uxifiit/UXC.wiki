@@ -6,7 +6,7 @@ External events data source must be selected in the session devices to include e
 ## Recording data
 
 * `Timestamp` : DateTime - Timestamp when the event was received.
-* `Source` : string - Name of the external application where the event ocurred.
+* `Source` : string - Name of the external application where the event occurred.
 * `EventName` : string - Name of the event, defined by the external application.
 * `EventData` : JSON string (optional) - Additional data about the event serialized in JSON string. 
 * `ValidTill` : DateTime (optional) - End of event validity.
@@ -19,4 +19,4 @@ Recording of external events are provided to an application through the local AP
 See [External Events Recording API](External-Events-Recording-API) for API reference.
 <!-- See [API Reference](API-Reference) for introduction into the UXC API.  -->
 
-**Note:** All API services receives [External Event JSON object](External-Events-Recording-API#External-Event-JSON), which is a bit different to the resulting [Recording Data](#Recording-Data). 
+**Note:** All API services receives [External Event JSON object](External-Events-Recording-API#external-event-json) which is a bit different to the resulting [Recording Data](#recording-data). 
