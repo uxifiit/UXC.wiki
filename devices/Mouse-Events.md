@@ -1,8 +1,10 @@
-
+Mouse events are recorded with the Windows API hook. 
 
 ## Recording Data
 
-* `Timestamp` : DateTime
+Each mouse event represents *move*, button event, or wheel scroll.
+
+* `Timestamp` : DateTime - Timestamp when the event was recorded.
 * `EventType` : MouseEventType, one of the following values:
     + `"Move"`
     + `"Click"`
@@ -12,11 +14,16 @@
     + `"Wheel"`
     + `"DragStart"`
     + `"DragFinish"`
-* `Button` : MouseButton
-* `Delta` : int
-* `X` : int
-* `Y` : int
+* `Button` : MouseButton, one of the following values:
+    + `"None"`
+    + `"Left"`
+    + `"Right"`
+    + `"Middle"`
+    + `"XButton1"`
+    + `"XButton2"`
+* `Delta` : int - vertical scroll change, if the wheel was moved.
+* `X` : int - horizontal position of the cursor in pixels.
+* `Y` : int - vertical position of the cursor in pixels
 
 [MouseEventData class definition](https://github.com/uxifiit/UXC/blob/master/src/core/UXC.Core.Data/Input/MouseEventData.cs)
 
-## Remarks

@@ -1,23 +1,22 @@
-Keyboard events provides logging of participant's keystrokes. 
+Keyboard events are recorded using the Windows API hook. This data source should not be used if participants type their private information during the recording.
 
 ## Recording Data
 
 Each keyboard event may represent key *press*, pushing the key *down*, or releasing the key to go *up*. 
 
-* `Timestamp` : DateTime
+* `Timestamp` : DateTime - Timestamp when the event was recorded.
 * `EventType` : KeyboardEventType - one of the following values:
     + `"KeyPress"`
     + `"KeyDown"`
     + `"KeyUp"`
-* `Alt` : boolean
-* `Control` : boolean
-* `KeyCode` : Key
+* `Alt` : boolean - if <kbd>Alt</kbd> was hold down during the event.
+* `Control` : boolean - if <kbd>Ctrl</kbd> was hold down during the event.
+* `KeyCode` : Key 
 * `KeyData` : Key
 * `Modifiers` : Key
-* `Shift` : boolean
+* `Shift` : boolean - if <kbd>Shift</kbd> was hold down during the event.
 * `KeyChar` : char
 
 [KeyboardEventData class definition](https://github.com/uxifiit/UXC/blob/master/src/core/UXC.Core.Data/Input/KeyboardEventData.cs)
 
-## Remarks
 

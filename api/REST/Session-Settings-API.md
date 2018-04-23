@@ -27,7 +27,7 @@ If no value exists for requested setting or no session is running, `null` value 
 
 Read the timestamp of when the session recording started.
 
-```
+```bash
 $ curl -X GET http://localhost:55555/api/session/recording/settings/Session/StartedAt
 
 "2018-03-15T10:44:57.8399515+01:00"
@@ -35,7 +35,7 @@ $ curl -X GET http://localhost:55555/api/session/recording/settings/Session/Star
 
 Read the participant's name entered in the question `Name` of the `User` questionary (Welcome step in the [sample session definition](API-Reference#session-definition-used-in-API-examples)).
 
-```
+```bash
 $ curl -X GET http://localhost:55555/api/session/recording/settings/User/Name
 
 "John Locke"
@@ -62,7 +62,7 @@ Sets the value for the session recording setting. If no such setting exists and 
 
 Write string value representing user's choice in an airline selection. 
 
-```
+```bash
 $ curl -X POST \
        -H "Content-Type: application/json" \
        http://localhost:55555/api/session/recording/settings/Airlines/Selected \

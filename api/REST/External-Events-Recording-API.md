@@ -2,6 +2,7 @@
 * [Send event](#send-event)
 * [Send many events](#send-many-events)
 
+
 ## External Event JSON
 
 * `system` : string - name of the application sending the event.
@@ -9,6 +10,7 @@
 * `data` : JSON object (optional) - data specifying the event. 
 * `timestamp` : long (optional) - timestamp when the event occurred in milliseconds from the epoch (01/01/1970 00:00:00). If not specified, timestamp when the event was received by the UXC is used. 
 * `validTill` : long (optional) - timestamp of the end of validity of the event.
+
 
 ## Send event
 
@@ -27,12 +29,40 @@ Empty.
 
 ### Examples
 
-```
+```bash
 $ curl -X POST \ 
        -H 'Content-Type: application/json' \
        --data '{ /* External Event JSON */ }' \ 
        http://localhost:55555/api/event
 ```
+
+Equivalent with jQuery, enable cross domain request:
+
+```javascript
+function sendEvent(system, name, timestamp, data) {
+    // construct external event object
+    var event = {
+        system: system,
+        name: name,
+        timestamp: timestamp,
+        data: data
+    };
+
+    $.ajax({
+        type: "POST",
+        url: "http://localhost:55555/api/event",
+        data: JSON.stringify(event),
+        crossDomain: true,
+        contentType:"application/json; charset=utf-8",
+        success: function () {
+            // event successfully sent
+        },
+        error: function (error) {
+            // failed to send event
+        }
+    });
+```
+
 
 ## Send many events
 
@@ -51,7 +81,7 @@ Empty.
 
 ### Examples
 
-```
+```bash
 $ curl -X POST \ 
        -H 'Content-Type: application/json' \
        --data '[ { /* External Event JSON */ }, ... ]' \ 

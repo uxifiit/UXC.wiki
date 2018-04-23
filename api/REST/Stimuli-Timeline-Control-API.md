@@ -23,7 +23,7 @@ Empty.
 Session recording is running and was started from the example session definition.
 To show effects of requesting continue, we use calls to [Session Control - Get current recording details](Session-Control-API#get-current-recording-details), note the change in the `currentStep` property.
 
-```
+```bash
 $ curl -X GET http://localhost:55555/api/session/recording/ 
 
 {
@@ -36,13 +36,13 @@ $ curl -X GET http://localhost:55555/api/session/recording/
 }
 ```
 
-```
+```bash
 $ curl -X POST \
        --data '' \
        http://localhost:55555/api/session/recording/timeline/continue
 ```
 
-```
+```bash
 $ curl -X GET http://localhost:55555/api/session/recording/ 
 
 {
@@ -77,7 +77,7 @@ Empty.
 Session recording is running and was started from the example session definition.
 To show effects of injecting new step, we use calls to [Session Control - Get current recording details](Session-Control-API#get-current-recording-details), note the change in the `currentStep` property.
 
-```
+```bash
 $ curl -X GET http://localhost:55555/api/session/recording/ 
 
 {
@@ -90,7 +90,7 @@ $ curl -X GET http://localhost:55555/api/session/recording/
 }
 ```
 
-```
+```bash
 $ curl -X POST \
        -h 'Content-Type: application/json' \
        --data '{ \
@@ -107,7 +107,7 @@ $ curl -X POST \
      http://localhost:55555/api/session/recording/timeline/step
 ```
 
-```
+```bash
 $ curl -X GET http://localhost:55555/api/session/recording/ 
 
 {

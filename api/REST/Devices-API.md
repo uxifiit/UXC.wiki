@@ -21,7 +21,7 @@ Returns states for all devices with timestamps of last change.
 
 ### Examples
 
-```
+```bash
 $ curl -X GET http://localhost:55555/api/device
 
 [{"device":"ET","state":"Connected","lastChange":"2018-03-08T14:27:29.9616392"},{"device":"EXTEV","state":"Connected","lastChange":"2018-03-08T14:27:28.4030785"},{"device":"KB","state":"Connected","lastChange":"2018-03-08T14:27:28.4367896"},{"device":"ME","state":"Connected","lastChange":"2018-03-08T14:27:28.4367896"},{"device":"SC","state":"Connected","lastChange":"2018-03-08T14:27:29.9616392"},{"device":"WCA","state":"Connected","lastChange":"2018-03-08T14:27:29.1518847"},{"device":"WCV","state":"Connected","lastChange":"2018-03-08T14:27:29.7073150"}]
@@ -45,7 +45,7 @@ Returns state of the selected device, specified with the parameter `deviceCode` 
 
 ### Examples
 
-```
+```bash
 $ curl -X GET http://localhost:55555/api/device/ET
 
 {"device":"ET","state":"Connected","lastChange":"2018-03-08T14:27:29.9616392"}
