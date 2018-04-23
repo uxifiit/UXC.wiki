@@ -21,7 +21,7 @@ Records new external event.
 ### Request
 
 * Parameters: None.
-* Body: [ExternalEvent](#External-Event-JSON).
+* Body: [ExternalEvent](#external-event-json)
 
 ### Response
 
@@ -73,7 +73,7 @@ Records array of external events.
 ### Request
 
 * Parameters: None.
-* Body: [ExternalEvent](#External-Event-JSON)[] - array of external events.
+* Body: [ExternalEvent](#external-event-json)[] - array of external events.
 
 ### Response
 
