@@ -12,7 +12,7 @@ Eye tracker device in UXC provides control of Tobii Pro remote eye trackers. It 
 
 If no eye tracker is available, you can simulate gaze positions with mouse cursor. Switch the *Eye Tracker device* setting in UXC options to the `Simulator` and reconnect the device.
 
-<p><img src="https://github.com/uxifiit/UXC/blob/master/docs/manual/options-eye-tracker.png" alt="UXC app options with eye tracker selection" height="120" /></p>
+<p><img src="https://github.com/uxifiit/UXC/blob/master/docs/manual/options-eye-tracker.png" alt="UXC app options with eye tracker selection" /></p>
 
 ## Configuration
 
