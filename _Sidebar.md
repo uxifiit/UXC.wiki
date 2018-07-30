@@ -18,7 +18,7 @@
     + [Keyboard events](Keyboard-Events)
     + [Mouse events](Mouse-Events)
     + [Webcam audio recording](Webcam-Audio-Recording)
-    + [Webcam video recording](Webcam-Audio-Recording)
+    + [Webcam video recording](Webcam-Video-Recording)
     + [Screencast video recording](Screencast-Video-Recording)
   + [Upload Recording to UXR](Upload-Recording-to-UXR)
   + [App Configuration](App-Configuration)
