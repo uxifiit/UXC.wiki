@@ -14,7 +14,7 @@ The video is recorded with camera default framerate.
     + `Extension` - output file format, default is `mp4`.
 * Session configuration:
     + `Preset` - specifies resolution of the video, one of the following values: 
-        + `Source` (default) - input resolution, i.e., original desktop resolution.
+        + `Source` (default) - input resolution, i.e., original webcam resolution.
         + `HD` - 1080p resolution.
         + `HDR` - 720p resolution.
         + `SD` - 480p resolution.
