@@ -66,7 +66,7 @@ Example of a simple news articles reading experiment.
 * Record eye tracking data, external events, keyboard events, mouse events, webcam and screencast video.
 * Start the session with introduction screen with custom description, then proceed with the eye tracker calibration.
 * After the eye tracker is calibrated, start the recording.
-* First, show the eye tracker validation, after which let the participant interact with applications on desktop. To finish the experiment, press F10, which will complete the step of showing desktop. 
+* First, show the eye tracker validation, after which let the participant interact with applications on desktop. To finish the experiment, press <kbd>F10</kbd>, which will complete the step of showing desktop. 
 * After the recording, show message to the participant.
  
 
