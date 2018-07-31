@@ -16,7 +16,7 @@ Any program available on the machine can be launched in the session. The step co
 ## Example
 
 Open Chrome web browser in Kiosk mode (fullscreen), navigate to the https://www.uxi.sk/ webpage.
-Addditional completion is set to allow participants to complete the step by pressing F10. 
+Addditional completion is set to allow participants to complete the step by pressing <kbd>F10</kbd>. 
 
 ```javascript
 {
