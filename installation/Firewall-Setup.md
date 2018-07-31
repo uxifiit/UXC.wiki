@@ -1,6 +1,6 @@
 Since the application hosts local web services, it attempts to open port at startup. There are two options to make it succeed:
 * Run the application with elevated privileges (as Administrator) - no further setup required.
-* Reserve port on the Windows firewall, so the basic system user may run the application without elevated privileges.
+* Reserve port on the Windows firewall, so all system users, or selected user, may run the application without elevated privileges.
 
 To reserve the default port `55555`, follow these steps:
 1. Open admin command prompt:
