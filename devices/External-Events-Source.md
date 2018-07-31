@@ -19,4 +19,4 @@ Recording of external events are provided to an application through the local AP
 See [External Events Recording API](External-Events-Recording-API) for API reference.
 <!-- See [API Reference](API-Reference) for introduction into the UXC API.  -->
 
-**Note:** All API services accepts [External Event JSON object](External-Events-Recording-API#external-event-json) which is a bit different to the resulting [Recording Data](#recording-data). 
+**Note:** All API services accepts [External Event JSON object](External-Events-Recording-API#external-event-json) which is a bit different to the resulting [Recording Data](#recording-data) described above. 
