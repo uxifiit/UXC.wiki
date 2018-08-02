@@ -101,7 +101,7 @@ Example of a simple news articles reading experiment.
     ],
     "postSessionSteps": [
         {
-            "aciton": {
+            "action": {
                 "actionType": "Instructions",
                 "instructions": "Thank you for participating in the experiment." 
             },
