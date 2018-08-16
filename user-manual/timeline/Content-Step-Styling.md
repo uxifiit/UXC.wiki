@@ -10,9 +10,9 @@ Use these properties in session step definition:
 
 ## Color 
 
-Color is defined with string value in any of the following formats:
+Color is defined with a string value in any of the following formats:
 * `#rgb`
 * `#rrggbb`
-* color name, e.g., `"Blue"`. See [Colors Class definition in MSDN](https://msdn.microsoft.com/en-us/library/system.windows.media.colors(v=vs.110).aspx) for complete list of available colors.
+* color name, e.g., `"Blue"`. See [Colors Class definition in MSDN](https://msdn.microsoft.com/en-us/library/system.windows.media.colors(v=vs.110).aspx) for complete list of available color names.
 
 
