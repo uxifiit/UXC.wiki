@@ -79,7 +79,7 @@ Questionary is completed by clicking on the *Submit* button, thus it is not need
             {
                 "actionType": "ChooseQuestionAnswer",
                 "id": "Colors",
-                "question": "Choose your favorite colors (max. 2)",
+                "question": "Choose your favorite colors (max. 3)",
                 "isRequired": true,
                 "limit": 3,
                 "answers": [ "Red", "Blue", "Green", "Black", "Yellow" ]
