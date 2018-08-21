@@ -74,7 +74,7 @@ Questionary is completed by clicking on the *Submit* button, thus it is not need
                 "actionType": "WriteQuestionAnswer",
                 "id": "Age",
                 "question": "Your age",
-                "validAnswerRegexPattern": "[1-9][0-9]*"
+                "validAnswerRegexPattern": "[1-9][0-9]{0,2}"
             },
             {
                 "actionType": "ChooseQuestionAnswer",
