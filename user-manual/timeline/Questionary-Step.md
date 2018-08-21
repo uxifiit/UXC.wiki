@@ -22,6 +22,10 @@ Each questionary and its questions may be identified with `id`. This is used for
         * *Text input answer*
             * `actionType : "WriteQuestionAnswer"`
             * `validAnswerRegexPattern` : string - if not empty and `isRequired` is set to `true`, the regex pattern is used to check for correctness of the answer.
+            * `isMultiline` : boolean - if `true` the input field accepts text wrapping.
+              * default value: `false`
+            * `width` : double - sets the width of the input field.
+            * `height` : double - sets the height of the input field, works for multiline input only.
         * *Choose answer*
             * `actionType : "ChooseQuestionAnswer"`
             * `answers` : string[] - array of available answers for the question. 
