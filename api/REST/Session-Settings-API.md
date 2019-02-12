@@ -50,8 +50,8 @@ Sets the value for the session recording setting. If no such setting exists and 
 ### Request
 
 * Parameters:
-    * `section` (URI) - name of the settings section, e.g., `Session`.
-    * `key` (URI) - name of the setting to read from the section, e.g., `StartedAt` from `Session` to return timestamp when the current recording started.
+    * `section` (URI) - name of the settings section, e.g., `Airlines`.
+    * `key` (URI) - name of the setting to write to the section, e.g., `Selected` to store participant's preference. 
 * Body: string value of the setting.
 
 ### Response
