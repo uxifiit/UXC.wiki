@@ -1,4 +1,4 @@
-UXC is a client application designed for conducting group studies with eye tracking. UXC is a part of the UXI Group Studies infrastructure developed at [User eXperience and Interaction Research Center](https://www.uxi.sk/) at [Faculty of Informatics of Information Technologies, Slovak University of Technology in Bratislava](https://fiit.stuba.sk/).
+UXC is a client application designed for conducting user group studies with eye tracking. UXC is a part of the UXI Group Studies infrastructure developed at [User eXperience and Interaction Research Center](https://www.uxi.sk/) at [Faculty of Informatics of Information Technologies, Slovak University of Technology in Bratislava](https://fiit.stuba.sk/).
 
 ## Main features 
 * Controlling devices for recording during the experiment session.
@@ -19,7 +19,7 @@ These devices and event sources are supported for data collection:
 
 * Tobii Pro eye trackers - using the [Tobii Pro SDK](http://developer.tobiipro.com/) - Tobii X2-60 and TX300 were tested,
 * Webcam video and audio recording - using the [FFmpeg](https://www.ffmpeg.org/) binary,
-* Screencast video recording - using the [UScreenCapture](http://www.umediaserver.net/umediaserver/download.html) utility and FFmpeg binary,
+* Screencast video recording - using the [UScreenCapture](http://www.umediaserver.net/components/index.html) utility and FFmpeg binary,
 * Keyboard and mouse events logging - using the Windows API hooks,
 * External events logging - using the locally hosted REST API and websockets with [ASP.NET SignalR](https://www.asp.net/signalr).
 
@@ -32,7 +32,7 @@ These types available of stimuli are provided for playback during the session re
 * Eye tracker calibration with customizable calibration plans
 * Eye tracker validation
 * Instructions
-* Questionary with write or choose answer questions
+* Questionary
 * Show desktop
 * Launch program
 * Welcome - Introduction into experiment

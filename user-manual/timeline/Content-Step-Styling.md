@@ -7,10 +7,11 @@ Use these properties in session step definition:
   * default value: `"black"`
 * `fontSize` : number - size of the font in texts. 
   * default value: `24`
+* `showCursor` : bool - if set to `false` the cursor will be hidden. Steps that require user's interactions ignore this setting, e.g., [Questionary](Questionary-Step), [Eye Tracker Calibration](Eye-Tracker-Calibration-Step).
 
 ## Color 
 
-Color is defined with a string value in any of the following formats:
+Color is defined with an RGB string or with name. Supported formats:
 * `#rgb`
 * `#rrggbb`
 * color name, e.g., `"Blue"`. See [Colors Class definition in MSDN](https://msdn.microsoft.com/en-us/library/system.windows.media.colors(v=vs.110).aspx) for complete list of available color names.

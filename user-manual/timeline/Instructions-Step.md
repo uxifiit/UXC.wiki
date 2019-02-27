@@ -3,9 +3,10 @@ Display textual instructions to the participant. Instructions are displayed at t
 ## Definition
 
 * `actionType : "Instructions"` (required)
-* `instructions` : string - text displayed in the center of the screen.
+* `instructions` : Text - text displayed in the center of the screen. This field can be either a single string value or array, which will be concanetad with new line character. 
 * `showContinue` : boolean (optional) - specifies whether the *Continue* button should be displayed to allow participant to close instructions and advance to next step in the timeline.
    * default value: `false` - use [StepCompletionSettings](Stimuli-Timeline-Definition#timeline-step-definition) if default value is used, otherwise, the participant won't be able to continue.
+* `continueButtonLabel` : string (optional) - text content of the continue button, default is `Continue`.
 
 Instructions step can be styled with additional settings, see [Content Step styling](Content-Step-Styling) for more details.
 * `foreground` : [Color](Content-Step-Styling#Color) (optional) - foreground color of the instructions text label.
@@ -28,26 +29,32 @@ Show instructions for the next stimulus and *Continue* button to leave instructi
 {
     "action": {
         "actionType": "Instructions",
-        "instructions": "Find a red circle in mix of objects on the next slide, then press F10 to continue."
+        "instructions": "Find a red circle in the mix of objects on the next slide.",
         "showContinue": true
     }
 }
 ```
 
-By default, Style of instructions step may be altered, for example:
+By default, style of instructions step may be altered, for example:
 * Foreground (text) color: black
 * Background color: white
 * Font size: 30
+* Hide mouse cursor
 
 ```javascript
 {
     "action": {
         "actionType": "Instructions",
-        "instructions": "Find a red circle in mix of objects on the next slide, press F10 to continue."
+        "instructions": [
+            "Find a red circle in mix of objects on the next slide.",
+            "",
+            "Press F10 to continue."
+        ],
         "showContinue": false,
         "foreground": "black",
         "background": "white",
-        "fontsize": 30
+        "fontsize": 30,
+        "showCursor": false
     },
     "completion": {
         "hotkeys": [ "F10" ]

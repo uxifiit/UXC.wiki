@@ -1,18 +1,21 @@
 Each session with eye tracker should start with the eye tracker calibration. Use this step in the *pre-session* timeline of the [Session Definition](Session-Recording-Definition). 
 
-For calibrating the eye tracker, circle point is animated on the screen, following the [calibration plan](#calibration-plan) (point sequence), stopping at each point location for a while when the tracker collects data samples for that location on the screen. 
+For calibrating the eye tracker, circle point is animated on the screen, following the [calibration plan](#calibration-plan) (point sequence), stopping at each point location for a while when the tracker collects data samples for that location on the screen. Time before and after the data collection, while the point is on the target position, can be adjusted in the step definition.
 
 The eye tracker calibration step consists of these steps: 
-1. **Head positioning** - participant should adjust his or her posture, or readjust the display with mounted eye tracker, to be in 60 cm distance from the screen and eyes tracked in the middle of the track box. For proper head positioning, eyes position and head distance are displayed to guide the participant. When the head positioning is completed and participant feels comfortable, he or she starts the calibration procedure.
-2. **Point animation** for calibration plan, participant follows animated circle point on the screen with gaze.
+1. **Head positioning** - participant should adjust his or her posture, or readjust the display with mounted eye tracker, to be in 60 cm distance from the screen and eyes positioned in the middle of the track box. For proper head positioning, eyes position and head distance are displayed to guide the participant. When the head positioning is completed and participant feels comfortable, he or she starts the calibration procedure.
+2. **Point animation** for calibration plan, participant follows animated circle point on the screen with gaze. 
 3. **Calibration result** - visual comparison of locations of calibration points and recorded samples, returned by the eye tracker. Calibration status is evaluated and guides participant to either continue in the recording (submit the calibration) or retry the calibration (jump back to step 1).  
 
 ## Definition 
 
 * `actionType : "EyeTrackerCalibration"` (required)
-* `customPlan` : Point2D[] (optional) - custom sequence of calibration points. Each point is normalized value of the screen resolution, e.g., center point is `[ 0.5, 0.5 ]`. Specifying the custom plan overrides the default 9-point plan. Points may be defined in 2 ways, e.g, for *(0.4, 0.3)* point: 
+* `customPlan` : Point2D[] (optional) - custom sequence of calibration points. Each point is normalized value of the screen resolution, i.e., the center point is `[ 0.5, 0.5 ]`. Specifying the custom plan overrides the default 9-point plan. Points may be defined in 2 ways, e.g, for *(0.4, 0.3)* point: 
     * As a tuple `[ 0.4, 0.3 ]`, or
     * As a Point2D object `{ "x" : 0.4, "y" : 0.3 }`
+* `pointCompletionBeginTimeout` : int (milliseconds) - time between reaching the target position on the screen and reporting it to the eye tracker, default value is `1000` milliseconds.
+* `pointCompletionEndTimeout` : int (milliseconds) - time between the calibration for the position was completed (as reported by the eye tracker) and the point starts moving to the next position in the calibration plan, default value is `300` milliseconds.
+* `isProfileEnabled` : bool - if set the true, display the UI for loading and saving calibrations. The stored calibration is stored in app local data directory, it is specific to the eye tracker device family, and must be given a name, e.g., participant's name.
 
 ## Result
 
