@@ -1,23 +1,23 @@
-UXC is a client application designed for conducting user group studies with eye tracking. UXC is a part of the UXI Group Studies infrastructure developed at [User eXperience and Interaction Research Center](https://www.uxi.sk/) at [Faculty of Informatics of Information Technologies, Slovak University of Technology in Bratislava](https://fiit.stuba.sk/).
+UXC is a client application for conducting user studies with eye tracking. UXC is a part of the UXI Group Studies infrastructure developed at [User eXperience and Interaction Research Center](https://www.uxi.sk/) at [Faculty of Informatics of Information Technologies, Slovak University of Technology in Bratislava](https://fiit.stuba.sk/).
 
 ## Main features 
-* Controlling devices for recording during the experiment session.
-* Experiment session recording with stimuli timeline playback
+* Recording data of study participant's interactions with available devices.
+* Presentation of stimuli to the participant.
 * Connection with the UXR management application for:
   + Remote start and control of the session recording,
-  + Upload recording data on session finish
-* Integration options for 3rd party applications used in the experiment, e.g., a web or desktop application through locally hosted REST API and web sockets, providing them with:
-  + Real-time access to eye tracking and other session recording data 
-  + Session recording control, i.e., to start/stop recording, query status, or control stimuli timeline playback
-  + Writing custom events
+  + Upload recording data on session finish.
+* Integration options for 3rd party applications used in the experiment, e.g., a web or desktop application through locally hosted REST API and web sockets, allowing them to:
+  + Access eye tracking data and other session recording data during the recording,
+  + Control the session recording, i.e., to start, stop, query status, or control stimuli timeline playback
+  + Send custom events.
 
-UXC is a .NET WPF desktop application licensed under the MIT license. It is developed as an alternative to existing solutions for conducting experiments with eye tracking , e.g., [Tobii Pro Studio](https://www.tobiipro.com/product-listing/tobii-pro-studio/), [SMI Experiment Center](https://www.smivision.com/), [OGama](https://www.ogama.net/), etc.
+UXC is a .NET WPF desktop application licensed under the MIT license. It is developed as an alternative to existing solutions for conducting experiments with eye tracking, e.g., [Tobii Pro Studio](https://www.tobiipro.com/product-listing/tobii-pro-studio/), [SMI Experiment Center](https://www.smivision.com/), [OGama](https://www.ogama.net/), etc.
 
 ## Supported devices
 
 These devices and event sources are supported for data collection:
 
-* Tobii Pro eye trackers - using the [Tobii Pro SDK](http://developer.tobiipro.com/) - Tobii X2-60 and TX300 were tested,
+* Eye trackers - currently, Tobii Pro devices with [Tobii Pro SDK](http://developer.tobiipro.com/) - Tobii X2-60 and TX300 were tested,
 * Webcam video and audio recording - using the [FFmpeg](https://www.ffmpeg.org/) binary,
 * Screencast video recording - using the [UScreenCapture](http://www.umediaserver.net/components/index.html) utility and FFmpeg binary,
 * Keyboard and mouse events logging - using the Windows API hooks,
@@ -27,15 +27,19 @@ Selection of devices and data sources is always upon you before starting the ses
 
 ## Stimuli timeline
 
-These types available of stimuli are provided for playback during the session recording:
+The study participants are presented with sequence of steps (stimuli) defined by the study owner. These steps represent activities for participants during the study. Each step starts when the previous one ends. An end of a step can be defined by a hotkey, time limit or an API call by a 3rd party application.
 
-* Eye tracker calibration with customizable calibration plans
-* Eye tracker validation
-* Instructions
-* Questionary
-* Show desktop
-* Launch program
-* Welcome - Introduction into experiment
+These types of steps for stimuli timeline are supported:
+
+* [Eye tracker calibration](Eye-Tracker-Calibration-Step) with customizable calibration plans
+* [Eye tracker validation](Eye-Tracker-Validation-Step)
+* [Instructions](Instructions-Step)
+* [Show image](Show-Image-Step)
+* [Questionary](Questionary-Step)
+* [Show desktop](Show-Desktop-Step)
+* [Launch and close program](Launch-and-Close-Program-Step)
+* [Welcome](Welcome-Step) for introducing the participant into the experiment
+
 
 Session recording timeline is segmented into three subsequences:
 
@@ -43,22 +47,21 @@ Session recording timeline is segmented into three subsequences:
 * Session - stimuli executed during the data recording, main part of the experiment.
 * Post-session - stimuli executed without data recording after the session, e.g., concluding instructions, questionary, or post-processing
 
-See [Stimuli timeline definition](Stimuli-Timeline-Definition) section for details.
+See [Stimuli timeline definition](Stimuli-Timeline-Definition) section for details how to define the timeline and [Stimuli timeline control API](Stimuli-Timeline-Control-API) section for controlling it during the recording through the local REST API of the UXC.
 
 ## Session control
 
-UXC is primarily designed as a fat client to simplify conducting user studies and experiments in parallel in multiple eye trackers laboratory, such as classroom with 20 workstations equipped with eye trackers at UXI FIIT STUBA. It can also be used for conducting single participant experiments locally because use of UXR group studies management application is optional. 
+UXC can be used for experiments with single participant at the time or in parallel in multiple eye trackers laboratory using the optional UXR group studies management application (see [separate repository for UXR](https://github.com/uxifiit/UXR)), such as classroom with 20 workstations equipped with eye trackers at [UXI FIIT STUBA](https://www.pewe.sk/uxi/ux-group-equipment-and-software/).
 
 UXC allows the session recording to be controlled in 3 ways:
-* Remotely by the study conductor through the UXR management application,
-* Locally, using the application user interface, or
+* Locally, using the application user interface,
+* Remotely by the study conductor through the UXR management application, or
 * Through the REST and web socket API by a 3rd party application.
 
 See [Usage Examples](Usage-Examples) section for examples. See [API Reference](API-Reference) section for details about connecting your app with UXC.
 
 ## Authors
 * Martin Konopka - [@martinkonopka](https://github.com/martinkonopka)
-
 
 ## Contacts
 * UXIsk

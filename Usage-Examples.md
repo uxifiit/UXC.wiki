@@ -1,40 +1,58 @@
-UXC is designed to give us more freedom in conducting user studies both in multiple eye trackers laboratory and individually on a single computer. Here, we give example for the main 3 types of experiment session recording.
+Experiment session recording is open by supplying a JSON file with session definition. See User Manual - [Session Recording Definition](Session-Recording-Definition) and [Stimuli timeline steps definition](stimuli-timeline-definition) sections for reference. 
 
-Experiment session recording can be defined through the UXC application interface or by supplying Session Definition JSON file. See User Manual - [Session Recording Definition](Session-Recording-Definition) and [Stimuli timeline steps definition](stimuli-timeline-definition) sections for reference. 
+There are 3 ways how to open session recording in the UXC:
 
 * [Locally defined session recording](#locally-defined-session-recording)
 * [Remotely controlled session recording](#remotely-controlled-session-recording)
 * [3rd party app controlled session recording](#3rd-party-app-controlled-session-recording)
 
-## Locally defined session recording
+In each case, a session definition JSON file must be supplied to instruct the UXC with:
+* which devices to use for recording,
+* timeline of stimuli for the participant. 
 
-<p><img src="https://github.com/uxifiit/UXC/blob/master/docs/usage/recording-local.png" alt="Overview of locally defined session recording" height="120" /></p>
+As an example of session, we define it with the following settings:
 
-Basic local session recording on a single workstation with the stimuli timeline:
-
-* Define session recording in a JSON file with a stimuli timeline, for example:
-    * Experiment introduction instructions,
-    * Eye tracker calibration, 
-    * Eye tracker data validation,
-    * Instructions, 
-    * User interaction with an application, e.g., a non-scrollable webpage displayed in fullscreen,
+* Selected devices for recording: eye tracker, webcam, screencast, keyboard and mouse events.
+* Welcome step - introduce participant to the experiment, request his or her name before start.
+* Pre-session stimuli timeline (devices are not recording data):
+    * Eye tracker calibration with default 9-point animation.
+* Session stimuli timeline (data is recorded)
+    * Instructions for eye tracker validation, 
+    * Eye tracker data validation with default 9-point animation,
+    * Instructions for the actual task in the experiment,
+    * User interaction with an application, e.g., a webpage displayed in fullscreen,
     * Questionary.
-* Select devices for recording: eye tracker, webcam, screencast, keyboard and mouse events.
+* Post-session stimuli timeline (devices are not recording data): 
+    * Thank the participant.
+
+JSON file with session definition:
 
 ```javascript
 {
-    "project" : "News reading experiment",
+    "project" : "Website usability study",
     "name" : "Pilot session",
     "devices" : [
         { "device": "ET" }, 
-        { "device": "EXTEV" },
-        { "device": "KB" }, 
-        { "device": "ME" },
         { "device": "WCV" }, 
-        { "device": "SC" }
+        { "device": "SC" },
+        { "device": "KB" }, 
+        { "device": "ME" }
     ],
     "welcome" : {
-        "description" : "In this experiment you will read news articles.\nTry to identify public opinion about the recent events."
+        "description" : [
+            "In this experiment you will search for news articles.",
+            "",
+            "Try to identify public opinion about the recent events."
+        ],
+        "id": "Participant",
+        "questions": [
+            {
+                "actionType": "WriteAnswerQuestion",
+                "id": "Name",
+                "question": "Please, enter your name before starting the experiment.",
+                "isRequired": true
+            }
+        ]
     },
     "preSessionSteps": [
         { 
@@ -43,24 +61,65 @@ Basic local session recording on a single workstation with the stimuli timeline:
     ],
     "sessionSteps": [
         {
+            "action": { 
+                "actionType": "Instructions",
+                "instructions": [
+                    "In the next screen you will be presented with similar point animation.",
+                    "",
+                    "Follow the moving point on the screen with your eyes.",
+                    "",
+                    "Start the animation by pressing the Continue button."
+                ],
+                "showContinue": true
+            }
+        }
+        {
             "action": { "actionType": "EyeTrackerValidation" } 
+        },
+        {
+            "action": {
+                "actionType": "Instructions",
+                "instructions": [
+                    "Search the website of the UXIsk research group for information about their eye tracking group lab.",
+                    "When you find the information, press the F10 key."
+                    "",
+                    "Open the web by pressing the Continue button."
+                ],
+                "showContinue": true
+            }
         },
         { 
             "action": {
                 "actionType": "LaunchProgram",
                 "path": "c:\\Program Files (x86)\\Google\\Chrome\\Application\\chrome.exe",
-                "arguments": "https://www.google.com/ --kiosk",
+                "arguments": "https://www.pewe.sk/uxi/ --kiosk",
             },
             "completion": { "hotkeys": [ "F10" ] } 
         },
         {
             "action": { 
                 "actionType": "Questionary",
+                "id": "Question"
                 "questions": [
                     {
-                        "actionType": "WriteQuestionAnswer",
-                        "question": "What is the public opinion about the recent events?",
-                        "isRequired": true
+                        "actionType": "WriteAnswerQuestion",
+                        "id": "WorkstationsCount",
+                        "question": "How many workstations with an eye tracker are in the laboratory?",
+                        "isRequired": true,
+                        "validAnswerRegexPattern": "[0-9]+"
+                    },
+                    {
+                        "actionType": "ChooseAnswerQuestion",
+                        "id": "OtherSensorTypes",
+                        "question": "What other sensor types are available at workstations?",
+                        "isRequired": true,
+                        "answers": [
+                            "EEG sensor",
+                            "ECG sensor",
+                            "GSR sensor",
+                            "Webcam",
+                            "Hand tracking"
+                        ]
                     }
                 ]
             }
@@ -77,6 +136,16 @@ Basic local session recording on a single workstation with the stimuli timeline:
     ]
 }
 ```
+
+
+## Locally defined session recording
+
+<p><img src="https://github.com/uxifiit/UXC/blob/master/docs/usage/recording-local.png" alt="Overview of locally defined session recording" height="120" /></p>
+
+Basic local session recording on a single workstation with the stimuli timeline:
+
+
+
 
 * Open the Session Definition JSON file in the UXC app.
 

@@ -10,7 +10,7 @@ The following diagram shows timelines playback and session recording events belo
 
 ```
                  |       pre-session timeline steps        |                  session timeline steps                   |   post-session timeline steps    |
-                  
+
    - - - - - - - | ---------------  ----------------       | ---------------  ----------------  ----------------       |  ---------------  -------------  |
    .           . | | eye tracker |  |              |       | | eye tracker |  |              |  |              |       |  |             |  | fixation  |  |
    .  welcome  . | | calibration |  | instructions |  ...  | | validation  |  | instructions |  | show desktop |  ...  |  | questionary |  | filtering |  |
