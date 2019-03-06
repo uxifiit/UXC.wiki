@@ -82,7 +82,7 @@ Example of a session definition for a simple web usability study:
 [Corresponding Session Definition JSON file](https://github.com/uxifiit/UXC/blob/master/docs/session-definition/samples/sample.json) for this session can be found in the `docs` directory in the project's repository and follows below:
 
 
-```
+```javascript
 {
     "project" : "Website usability study",
     "name" : "Pilot session",
@@ -155,7 +155,7 @@ Example of a session definition for a simple web usability study:
             "action": {
                 "actionType": "LaunchProgram",
                 "path": "c:\\Program Files (x86)\\Google\\Chrome\\Application\\chrome.exe",
-                "arguments": "https://www.pewe.sk/uxi/ --kiosk"
+                "arguments": "--kiosk --incognito https://www.pewe.sk/uxi/"
             },
             "completion": { "hotkeys": [ "F10" ] } 
         },

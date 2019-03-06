@@ -6,6 +6,7 @@ To complete the step, use the StepCompletionSettings in [Timeline step definitio
 
 * `actionType : "ShowDesktop"` (required)
 * `minimizeAll` : boolean - if set to `true`, all running applications are minimzed before showing the desktop to the participant. Default value is `false`. The UXC application window is hidden in the tray during the session recording by default, irrespective to this setting.
+* `showTaskbar` : boolean (optional) - by default, the taskbar is hidden during the session recording. If set to `true`, the taskbar is shown during this step.  Use this option only if need the participant to interact with taskbar during the recording.
 
 ## Result 
 
