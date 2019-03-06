@@ -33,7 +33,7 @@ Before recording, the eye tracker should be calibrated for participant. Use [Sti
 
 Recording data contains raw gaze data returned by the tracker in [GazeData](#GazeData) objects. Structure of the GazeData objects reflects original Tobii Pro gaze data structures. 
 
-For reference, see [GazeData class definition](https://github.com/uxifiit/UXC/blob/master/src/core/UXC.Core.Data/GazeData.cs) in project's repository. 
+For reference, see [GazeData class definition](https://github.com/uxifiit/UXC/blob/master/src/core/UXC.Core.Data/GazeData.cs) in the project's repository. 
 
 ### GazeData
 
