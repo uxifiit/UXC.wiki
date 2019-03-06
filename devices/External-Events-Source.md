@@ -11,7 +11,7 @@ External events data source must be selected in the session devices to include e
 * `EventData` : JSON string (optional) - Additional data about the event serialized in JSON string. 
 * `ValidTill` : DateTime (optional) - End of event validity.
 
-For reference, see [ExternalEventData class definition](https://github.com/uxifiit/UXC/blob/master/src/core/UXC.Core.Data/ExternalEventData.cs) in project's repository.
+For reference, see [ExternalEventData class definition](https://github.com/uxifiit/UXC/blob/master/src/core/UXC.Core.Data/ExternalEventData.cs) in the project's repository.
 
 ## API
 
