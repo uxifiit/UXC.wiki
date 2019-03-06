@@ -35,25 +35,26 @@ Each device required for the session recording is specified with the typecode of
 * `configuration` : object (optional) - key-value configuration settings for the device. See description of each device for available settings, if any; otherwise, ignore.
 
 
-## Examples
+## Template
 
-Session definition template, fill-in comments with values and objects. 
+[The template for session definition](https://github.com/uxifiit/UXC/blob/master/docs/session-definition/session.json.template) is available in the project repository . To use the template, fill in or remove blocks enclosed in comments `/* ... */`, since the JSON does not support comments.
 
 ```javascript
 {
     "project": /* project name */,
     "name": /* session name */,
     "devices": [
-         /* insert device definitions here */ 
+         /* insert device definitions */ 
+    ],
+    "recorders": [ 
+         /* insert required data recorders */
     ],
     "welcome": /* welcome step definition */,
     "preSessionSteps": [
         /* insert session preparation steps */
-        // { "action": { "actionType": "EyeTrackerCalibration" } },
     ],
     "sessionSteps": [
         /* insert session recording steps */
-        // { "action": { "actionType": "ShowDesktop" }, "completion": { "hotkeys": [ "F10" ] } },
     ],
     "postSessionSteps": [
         /* insert session processing steps */
@@ -61,29 +62,58 @@ Session definition template, fill-in comments with values and objects.
 }
 ```
 
-Example of a simple news articles reading experiment.
+Example of a session definition for a simple web usability study:
 
-* Record eye tracking data, external events, keyboard events, mouse events, webcam and screencast video.
-* Start the session with introduction screen with custom description, then proceed with the eye tracker calibration.
-* After the eye tracker is calibrated, start the recording.
-* First, show the eye tracker validation, after which let the participant interact with applications on desktop. To finish the experiment, press <kbd>F10</kbd>, which will complete the step of showing desktop. 
-* After the recording, show message to the participant.
+* Project name (study): `Website usability study`
+* Session name: `Pilot session`
+* Selected devices for recording: eye tracker, webcam, screencast, keyboard and mouse events.
+* Welcome step - introduce participant to the experiment, request his or her name before start.
+* Pre-session stimuli timeline (devices are not recording data):
+    * Eye tracker calibration with default 9-point animation.
+* Session stimuli timeline (data is recorded)
+    * Instructions for eye tracker validation, 
+    * Eye tracker data validation with default 9-point animation,
+    * Instructions for the actual task in the experiment,
+    * User interaction with an application, e.g., a webpage displayed in fullscreen,
+    * Questionary.
+* Post-session stimuli timeline (devices are not recording data): 
+    * Thank the participant.
  
+[Corresponding Session Definition JSON file](https://github.com/uxifiit/UXC/blob/master/docs/session-definition/samples/sample.json) for this session can be found in the `docs` directory in the project's repository and follows below:
 
-```javascript
+
+```
 {
-    "project" : "News reading experiment",
+    "project" : "Website usability study",
     "name" : "Pilot session",
     "devices" : [
         { "device": "ET" }, 
-        { "device": "EXTEV" },
-        { "device": "KB" }, 
-        { "device": "ME" },
         { "device": "WCV" }, 
-        { "device": "SC" }
+        { "device": "SC" },
+        { "device": "KB" }, 
+        { "device": "ME" }
     ],
     "welcome" : {
-        "description" : "In this experiment you will read news articles."
+        "description" : [
+            "In this experiment you will search a website for requested information.",
+            "",
+            "During the experiment, data of your eye movements, mouse movements, key presses,",
+            "screencast and webcam video will be recorded for the research purposes.",
+            "",
+            "Experiment outline:",
+            "1. Eye tracker setup - calibration & validation",
+            "2. Experiment task",
+            "3. Questionary"
+        ],
+        "id": "Participant",
+        "questions": [
+            {
+                "actionType": "WriteAnswerQuestion",
+                "id": "Name",
+                "question": "Please, enter your name before starting the experiment.",
+                "isRequired": true
+            }
+        ]
     },
     "preSessionSteps": [
         { 
@@ -92,11 +122,71 @@ Example of a simple news articles reading experiment.
     ],
     "sessionSteps": [
         {
+            "action": { 
+                "actionType": "Instructions",
+                "instructions": [
+                    "In the next screen you will be presented with similar point animation.",
+                    "",
+                    "Follow the moving point on the screen with your eyes.",
+                    "",
+                    "Start the animation by pressing the Continue button."
+                ],
+                "showContinue": true
+            }
+        },
+        {
             "action": { "actionType": "EyeTrackerValidation" } 
         },
+        {
+            "action": {
+                "actionType": "Instructions",
+                "instructions": [
+                    "Search the website of the UXIsk research group for the information page about their eye tracking group lab.",
+                    "Study the webpage about the group lab.",
+                    "",
+                    "When you feel you have found all available information about the lab, press the F10 key.",
+                    "",
+                    "Open the web by pressing the Continue button."
+                ],
+                "showContinue": true
+            }
+        },
         { 
-            "action": { "actionType": "ShowDesktop", "minimizeAll": false }, 
+            "action": {
+                "actionType": "LaunchProgram",
+                "path": "c:\\Program Files (x86)\\Google\\Chrome\\Application\\chrome.exe",
+                "arguments": "https://www.pewe.sk/uxi/ --kiosk"
+            },
             "completion": { "hotkeys": [ "F10" ] } 
+        },
+        {
+            "action": { 
+                "actionType": "Questionary",
+                "id": "Question",
+                "questions": [
+                    {
+                        "actionType": "WriteAnswerQuestion",
+                        "id": "WorkstationsCount",
+                        "question": "How many workstations with an eye tracker are in the laboratory?",
+                        "isRequired": true,
+                        "validAnswerRegexPattern": "[0-9]+"
+                    },
+                    {
+                        "actionType": "ChooseAnswerQuestion",
+                        "id": "OtherSensorTypes",
+                        "question": "What other sensor types are available in the laboratory?",
+                        "limit": null,
+                        "isRequired": true,
+                        "answers": [
+                            "EEG sensor",
+                            "ECG sensor",
+                            "GSR sensor",
+                            "Webcam",
+                            "Hand tracking"
+                        ]
+                    }
+                ]
+            }
         }
     ],
     "postSessionSteps": [
@@ -105,7 +195,7 @@ Example of a simple news articles reading experiment.
                 "actionType": "Instructions",
                 "instructions": "Thank you for participating in the experiment." 
             },
-            "completion": { "duration": "00:00:10" }
+            "completion": { "duration": "00:00:03" }
         }
     ]
 }
