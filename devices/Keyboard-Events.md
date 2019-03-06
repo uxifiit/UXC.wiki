@@ -19,4 +19,4 @@ Each keyboard event may represent key *press*, pushing the key *down*, or releas
 * `Shift` : boolean - if <kbd>Shift</kbd> was held down during the event.
 * `KeyChar` : char
 
-For reference, see [KeyboardEventData class definition](https://github.com/uxifiit/UXC/blob/master/src/core/UXC.Core.Data/Input/KeyboardEventData.cs) in project's repository.
+For reference, see [KeyboardEventData class definition](https://github.com/uxifiit/UXC/blob/master/src/core/UXC.Core.Data/Input/KeyboardEventData.cs) in the project's repository.
