@@ -15,8 +15,8 @@ Each questionary and its questions may be identified with `id`. This is used for
 * `questions` : QuestionActionSettings[] - array of questions contained in this questionary:
     * `actionType` : string - answer type, see below.
     * `id` : string - identification of the question, used to identify the answer in the result and SessionRecording settings. 
-    * `question` : string - text of the question. 
-    * `helpText` : string - help text displayed when the participant fails to answer the question.
+    * `question` : Text - text of the question. Value in this field can be either a single string value or array of strings, which will be concanetad with new line character. 
+    * `helpText` : string - help text displayed under the question, if this question is required and the participant's answer was not valid.
     * `isRequired` : boolean - specifies whether the question must be answered in order to continue in the sessions.
     * Other settings specific to each answer type. Currently, these are supported: 
         * *Text input answer*
@@ -25,13 +25,14 @@ Each questionary and its questions may be identified with `id`. This is used for
             * `isMultiline` : boolean - if `true` the input field accepts text wrapping.
               * default value: `false`
             * `width` : double - sets the width of the input field.
-            * `height` : double - sets the height of the input field, works for multiline input only.
+            * `height` : double - sets the height of the input field, works for multiline input only (`isMultiline` set to `true`).
         * *Choose answer*
             * `actionType : "ChooseAnswerQuestion"`
             * `answers` : string[] - array of available answers for the question. 
             * `limit` : int - maximum number of answers which the participant may choose.
             * `minimum`: int (optional) - minimum number of answers that must be chosen. If omitted (or `null` value is passed), defaults to `1`, if `isRequired` is set to `true`; otherwise, 0. 
 
+Questionary step is a content step, it can be configured with additional settings common for all content steps. See [Content Step styling](Content-Step-Styling) for details. Because questionary requires participant's interaction, the `showCursor` setting has no effect.
 
 ## Result
 
@@ -49,6 +50,7 @@ Show questionary with questions about participant:
 * Name, cannot be empty.
 * Age, constrained by the regex pattern to accept only valid age values.
 * Choice for 3 favorite colors.
+
 Questionary is completed by clicking on the *Submit* button, thus it is not needed to specify `completion`. 
 
 ```javascript

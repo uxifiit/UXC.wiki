@@ -3,17 +3,11 @@ At the start of the recording session, welcome step may be displayed to describe
 ## Definition
 
 * `ignore` : boolean - whether the welcome step should be displayed or ignored. 
-* `customTitle` : string (optional) - title of the experiment displayed to the participant. If empty, session name from the session definition is used.
+* `title` : string (optional) - title of the experiment displayed to the participant. If empty, project name from the session definition is used.
 * `description` : string (optional) - instructions for experiment displayed to the participant. Use `\n` to insert line breaks in the descriptions.
 * [Questionary](questionary-step#definition) step properties (optional).
 
-Welcome step can be styled with these additional settings, see [Content Step styling](Content-Step-Styling) for more details.
-* `foreground` : [Color](Content-Step-Styling#Color) (optional) - text foreground color.
-  * default value: `"white"`
-* `background` : [Color](Content-Step-Styling#Color) (optional) - background color.
-  * default value: `"black"`
-* `fontSize` : number
-  * default value: `24`
+Welcome step is a content step, it can be configured with additional settings common for all content steps. See [Content Step styling](Content-Step-Styling) for details.
 
 ## Result
 
@@ -29,7 +23,7 @@ Example definition of the Welcome step with:
 
 ```javascript
 {
-    "customTitle": "Welcome",
+    "title": "Welcome",
     "description": "In this experiment you will read news articles.\nTo continue to next steps, use F10 key."
 }
 ```
@@ -38,7 +32,7 @@ Example definition with changed colors of background to white and foreground to 
 
 ```javascript
 {
-    "customTitle": "Welcome",
+    "title": "Welcome",
     "description": "In this experiment you will read news articles.\nTo continue to next steps, use F10 key.",
     "foreground": "Black",
     "background": "White"
@@ -52,7 +46,7 @@ Example definition with all settings:
 
 ```javascript
 {
-    "customTitle": "Welcome",
+    "title": "Welcome",
     "description": [
         "In this experiment you will read news articles.",
         "Enter your name before starting the experiment."

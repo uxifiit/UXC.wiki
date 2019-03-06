@@ -4,12 +4,12 @@ Display textual instructions to the participant. Instructions are displayed at t
 
 * `actionType : "Instructions"` (required)
 * `title` : string (optional) - heading displayed in the top left corner of the screen.
-* `instructions` : Text - text displayed in the center of the screen. This field can be either a single string value or array, which will be concanetad with new line character. 
+* `instructions` : Text - text displayed in the center of the screen. Value in this field can be either a single string value or array of strings, which will be concanetad with new line character. 
 * `showContinue` : boolean (optional) - specifies whether the *Continue* button should be displayed to allow participant to close instructions and advance to next step in the timeline.
    * default value: `false` - use [StepCompletionSettings](Stimuli-Timeline-Definition#timeline-step-definition) if default value is used, otherwise, the participant won't be able to continue.
 * `continueButtonLabel` : string (optional) - text content of the continue button, default is `Continue`.
 
-Instructions step can be styled with additional settings, see [Content Step styling](Content-Step-Styling) for more details.
+Instructions step is a content step, it can be configured with additional settings common for all content steps. See [Content Step styling](Content-Step-Styling) for details.
 
 ## Result
 

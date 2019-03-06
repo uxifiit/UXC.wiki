@@ -11,11 +11,13 @@ The eye tracker calibration step consists of these steps:
 
 * `actionType : "EyeTrackerCalibration"` (required)
 * `customPlan` : Point2D[] (optional) - custom sequence of calibration points. Each point is normalized value of the screen resolution, i.e., the center point is `[ 0.5, 0.5 ]`. Specifying the custom plan overrides the default 9-point plan. Points may be defined in 2 ways, e.g, for *(0.4, 0.3)* point: 
-    * As a tuple `[ 0.4, 0.3 ]`, or
-    * As a Point2D object `{ "x" : 0.4, "y" : 0.3 }`
+    * as a tuple `[ 0.4, 0.3 ]`, or
+    * as a Point2D object `{ "x" : 0.4, "y" : 0.3 }`
 * `pointCompletionBeginTimeout` : int (milliseconds) - time between reaching the target position on the screen and reporting it to the eye tracker, default value is `1000` milliseconds.
 * `pointCompletionEndTimeout` : int (milliseconds) - time between the calibration for the position was completed (as reported by the eye tracker) and the point starts moving to the next position in the calibration plan, default value is `300` milliseconds.
 * `isProfileEnabled` : bool - if set the true, display the UI for loading and saving calibrations. The stored calibration is stored in app local data directory, it is specific to the eye tracker device family, and must be given a name, e.g., participant's name.
+
+Eye Tracker Calibration step is a content step, it can be configured with additional settings common for all content steps. See [Content Step styling](Content-Step-Styling) for details. Because eye tracker calibration requires participant's interaction, the `showCursor` setting has no effect.
 
 ## Result
 

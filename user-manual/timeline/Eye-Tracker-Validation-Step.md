@@ -36,14 +36,7 @@ Any custom sequence may defined in the definition which will override the defaul
     * default: `"Follow the green point"`
 * `pointColor` : [Color](Content-Step-Styling#Color) - fill color of the animated point. 
 
-Eye Tracker Validation step can be styled with additional settings, see [Content Step styling](Content-Step-Styling) for more details.
-* `foreground` : [Color](Content-Step-Styling#Color) (optional) - foreground color of the instructions text label.
-  * default value: `"white"`
-* `background` : [Color](Content-Step-Styling#Color) (optional) - background color.
-  * default value: `"black"`
-* `fontSize` : number
-  * default value: `24`
-
+Eye Tracker Validation step is a content step, it can be configured with additional settings common for all content steps. See [Content Step styling](Content-Step-Styling) for details.
 
 ## Result
 

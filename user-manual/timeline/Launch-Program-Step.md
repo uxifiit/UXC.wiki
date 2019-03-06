@@ -58,7 +58,7 @@ Open Chrome web browser in Kiosk mode (fullscreen) and incognito, navigate to th
 }
 ```
 
-The participant's name is retrieved in the preceding Questionary step. The arguments in parameter for the URI must match `id` of the questionary and question.
+The participant's name is retrieved in the preceding Questionary step. The arguments in parameter for the URI must match values in `id` fields of the questionary and question definitions.
 
 ```javascript
 {
