@@ -1,5 +1,7 @@
 UXC is a client application for conducting user studies with eye tracking. UXC is a part of the UXI Group Studies infrastructure developed at [User eXperience and Interaction Research Center](https://www.uxi.sk/) at [Faculty of Informatics of Information Technologies, Slovak University of Technology in Bratislava](https://fiit.stuba.sk/).
 
+![UXC](/docs/uxc.png)
+
 ## Main features 
 * Recording data of study participant's interactions with available devices.
 * Presentation of stimuli to the participant.
