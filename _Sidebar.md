@@ -20,6 +20,7 @@
     + [Webcam audio recording](Webcam-Audio-Recording)
     + [Webcam video recording](Webcam-Video-Recording)
     + [Screencast video recording](Screencast-Video-Recording)
+  + [Data Recorders](Session-Data-Recorders)
   + [Upload Recording to UXR](Upload-Recording-to-UXR)
   + [App Configuration](App-Configuration)
 * [API Reference](API-Reference)

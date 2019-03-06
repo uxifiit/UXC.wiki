@@ -1,13 +1,14 @@
-For each completed session recording, a set of data files is stored in the local app data folder, individually for each session, and can also be accessed through the application UI:
+For each completed session recording, a set of data files is stored in the local app data folder individually for each session, and can also be accessed through the application user interface in the `recordings` tab:
 
 ``` 
 C:\Users\<username>\AppData\Local\UXC\recording\<session identifier>\
 ```
+<p><img src="https://github.com/uxifiit/UXC/blob/master/docs/usage/recording-data.png" alt="Access to data of recorded sessions in UXC" height="250" /></p>
 
 <!-- screenshot -->
 
 The session recording folder contains these files:
-* `definition.json` - JSON file with definition object for this recording, see [Session Definition](Session-Recording-Definition#Session definition JSON structure) for details.
+* `definition.json` - JSON file with definition object for this recording, see [Session Definition](Session-Recording-Definition#Session-definition-JSON-structure) for details.
 * `session.json` - JSON file with events that occurred during the session recording, including changes in session state and timeline playback. See [Session events](#session-events) below for details. 
 * `settings.json` - JSON file with key-value storage of session settings. Settings are accessible during the recording from timeline steps and REST API.  See [Session settings](#session-settings) below for details.  
 * Device specific files for each device used in the recording, identified with typecode. Default format is JSON:
@@ -101,15 +102,17 @@ Settings structure:
 * `<sectionId>` 
   + `<settingsKey> : <settingsValue>`
 
+By default, these settings are stored for each session:
+
 * `Session` : section for key-value settings object:
   + `Id` : string - session identifier.
   + `OpenedAt` : DateTime - local timestamp of opening the recording.
   + `StartedAt` : DateTime - local timestamp of data recording start.
   + `FinishedAt` : DateTime - local timestamp of session completion.  
 
-Additional data is added from completed [Questionary steps](Questionary-Step), where `id` of the questionary identifies section, and `id` of each question is the key for value.
+Additional data is added from completed [Questionary steps](Questionary-Step), where value of questionary `id` is used as a `<sectionId>`, and `id` of each question is the `<settingsKey>` for the answer, stored in the `<settingsValue>`.
 
-Session settings may also be accessed through the app REST API. 
+Session settings may also be accessed through the app REST API, see API Reference - [Session Settings API](Session-Settings-API). 
 
 ### Example
 
