@@ -25,7 +25,7 @@ As an example of session, we define it with the following settings:
 * Post-session stimuli timeline (devices are not recording data): 
     * Thank the participant.
 
-JSON file with session definition:
+Corresponding JSON file for this session definition:
 
 ```javascript
 {
@@ -40,9 +40,15 @@ JSON file with session definition:
     ],
     "welcome" : {
         "description" : [
-            "In this experiment you will search for news articles.",
+            "In this experiment you will search a website for requested information.",
             "",
-            "Try to identify public opinion about the recent events."
+            "During the experiment, data of your eye movements, mouse movements, key presses,",
+            "screencast and webcam video will be recorded for the research purposes.",
+            "",
+            "Experiment outline:",
+            "1. Eye tracker setup - calibration & validation",
+            "2. Experiment task",
+            "3. Questionary"
         ],
         "id": "Participant",
         "questions": [
@@ -72,7 +78,7 @@ JSON file with session definition:
                 ],
                 "showContinue": true
             }
-        }
+        },
         {
             "action": { "actionType": "EyeTrackerValidation" } 
         },
@@ -80,8 +86,10 @@ JSON file with session definition:
             "action": {
                 "actionType": "Instructions",
                 "instructions": [
-                    "Search the website of the UXIsk research group for information about their eye tracking group lab.",
-                    "When you find the information, press the F10 key."
+                    "Search the website of the UXIsk research group for the information page about their eye tracking group lab.",
+                    "Study the webpage about the group lab.",
+                    "",
+                    "When you feel you have found all available information about the lab, press the F10 key.",
                     "",
                     "Open the web by pressing the Continue button."
                 ],
@@ -92,14 +100,14 @@ JSON file with session definition:
             "action": {
                 "actionType": "LaunchProgram",
                 "path": "c:\\Program Files (x86)\\Google\\Chrome\\Application\\chrome.exe",
-                "arguments": "https://www.pewe.sk/uxi/ --kiosk",
+                "arguments": "https://www.pewe.sk/uxi/ --kiosk"
             },
             "completion": { "hotkeys": [ "F10" ] } 
         },
         {
             "action": { 
                 "actionType": "Questionary",
-                "id": "Question"
+                "id": "Question",
                 "questions": [
                     {
                         "actionType": "WriteAnswerQuestion",
@@ -111,7 +119,8 @@ JSON file with session definition:
                     {
                         "actionType": "ChooseAnswerQuestion",
                         "id": "OtherSensorTypes",
-                        "question": "What other sensor types are available at workstations?",
+                        "question": "What other sensor types are available in the laboratory?",
+                        "limit": null,
                         "isRequired": true,
                         "answers": [
                             "EEG sensor",
@@ -131,7 +140,7 @@ JSON file with session definition:
                 "actionType": "Instructions",
                 "instructions": "Thank you for participating in the experiment." 
             },
-            "completion": { "duration": "00:00:10" }
+            "completion": { "duration": "00:00:03" }
         }
     ]
 }
