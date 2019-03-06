@@ -3,7 +3,7 @@ For each completed session recording, a set of data files is stored in the local
 ``` 
 C:\Users\<username>\AppData\Local\UXC\recording\<session identifier>\
 ```
-<p><img src="https://github.com/uxifiit/UXC/blob/master/docs/usage/recording-data.png" alt="Access to data of recorded sessions in UXC" height="250" /></p>
+<p><img src="https://github.com/uxifiit/UXC/blob/master/docs/usage/recording-data.png" alt="Access to data of recorded sessions in UXC" /></p>
 
 <!-- screenshot -->
 
