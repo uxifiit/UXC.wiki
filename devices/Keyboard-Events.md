@@ -11,12 +11,12 @@ Each keyboard event may represent key *press*, pushing the key *down*, or releas
     + `"KeyPress"`
     + `"KeyDown"`
     + `"KeyUp"`
-* `Alt` : boolean - if <kbd>Alt</kbd> was hold down during the event.
-* `Control` : boolean - if <kbd>Ctrl</kbd> was hold down during the event.
+* `Alt` : boolean - if <kbd>Alt</kbd> was held down during the event.
+* `Control` : boolean - if <kbd>Ctrl</kbd> was held down during the event.
 * `KeyCode` : Key 
 * `KeyData` : Key
 * `Modifiers` : Key
-* `Shift` : boolean - if <kbd>Shift</kbd> was hold down during the event.
+* `Shift` : boolean - if <kbd>Shift</kbd> was held down during the event.
 * `KeyChar` : char
 
 [KeyboardEventData class definition](https://github.com/uxifiit/UXC/blob/master/src/core/UXC.Core.Data/Input/KeyboardEventData.cs)
