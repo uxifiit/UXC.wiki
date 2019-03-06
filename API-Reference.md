@@ -81,7 +81,7 @@ For example CURL calls we use this sample session definition.
         "id": "User",
         "questions": [
             {
-                "actionType": "WriteQuestionAnswer",
+                "actionType": "WriteAnswerQuestion",
                 "id": "Name",
                 "isRequired": true
             }
@@ -109,7 +109,7 @@ For example CURL calls we use this sample session definition.
                 "actionType": "Questionary",
                 "questions": [
                     {
-                        "actionType": "WriteQuestionAnswer",
+                        "actionType": "WriteAnswerQuestion",
                         "question": "What is the public opinion about the recent events?",
                         "isRequired": true
                     }

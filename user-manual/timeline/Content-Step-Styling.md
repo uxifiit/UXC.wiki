@@ -7,7 +7,7 @@ Use these properties in session step definition:
   * default value: `"black"`
 * `fontSize` : number - size of the font in texts. 
   * default value: `24`
-* `showCursor` : bool - if set to `false` the cursor will be hidden. Steps that require user's interactions ignore this setting, e.g., [Questionary](Questionary-Step), [Eye Tracker Calibration](Eye-Tracker-Calibration-Step).
+* `showCursor` : bool (nullable) - if set to `false` the cursor will be hidden. Steps that require user's interactions ignore this setting, e.g., [Questionary](Questionary-Step), [Eye Tracker Calibration](Eye-Tracker-Calibration-Step). If ommitted (or `null` value is passed), default settings for the step is used.
 
 ## Color 
 

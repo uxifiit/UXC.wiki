@@ -95,7 +95,7 @@ Preview of the `session.json` file with questionary in the welcome step. From re
 
 ## Session settings
 
-Session settings is a key-value storage organized into sections. It contains basic data about the session which can be accessed in Timeline steps, e.g., [Launch Program step](Launch-Program-Step) for program arguments. 
+Session settings is a key-value storage organized into sections. It contains basic data about the session which can be accessed in Timeline steps and used during the session recording by certain steps, e.g., [Instructions](Instructions-Step) or [Launch Program Step](Launch-Program-Step) in program arguments.
 
 Settings structure:
 

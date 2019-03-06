@@ -10,6 +10,7 @@
     + [Questionary](Questionary-Step)
     + [Show Desktop](Show-Desktop-Step)
     + [Launch Program](Launch-Program-Step)
+    + [Close Program](Close-Program-Step)
     + [Fixation Filter](Fixation-Filter-Step)
   + [Session Data](Session-Data)
   + [Devices and Recording Data](Devices-and-Recording-Data)

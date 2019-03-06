@@ -33,13 +33,14 @@ The study participants are presented with sequence of steps (stimuli) defined by
 
 These types of steps for stimuli timeline are supported:
 
-* [Eye tracker calibration](Eye-Tracker-Calibration-Step) with customizable calibration plans
-* [Eye tracker validation](Eye-Tracker-Validation-Step)
+* [Eye Tracker Calibration](Eye-Tracker-Calibration-Step) with customizable calibration plans
+* [Eye Tracker Validation](Eye-Tracker-Validation-Step)
 * [Instructions](Instructions-Step)
-* [Show image](Show-Image-Step)
+* [Show Image](Show-Image-Step)
 * [Questionary](Questionary-Step)
-* [Show desktop](Show-Desktop-Step)
-* [Launch and close program](Launch-and-Close-Program-Step)
+* [Show Desktop](Show-Desktop-Step)
+* [Launch Program](Launch-Program-Step)
+* [Close Program](Close-Program-Step)
 * [Welcome](Welcome-Step) for introducing the participant into the experiment
 
 

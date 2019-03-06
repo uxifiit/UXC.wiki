@@ -53,19 +53,22 @@ Example definition with all settings:
 ```javascript
 {
     "customTitle": "Welcome",
-    "description": "In this experiment you will read news articles.\nEnter your name before starting the experiment.",
+    "description": [
+        "In this experiment you will read news articles.",
+        "Enter your name before starting the experiment."
+    ],
     "foreground": "Black",
     "background": "White"
     "id": "User",   
     "questions": [
         {
-            "actionType": "WriteQuestionAnswer",
+            "actionType": "WriteAnswerQuestion",
             "id": "Name",
             "question": "Your name",
             "isRequired": true
         },
         {
-            "actionType": "ChooseQuestionAnswer",
+            "actionType": "ChooseAnswerQuestion",
             "id": "Terms",
             "question": "Data collection agreement",
             "isRequired": true,

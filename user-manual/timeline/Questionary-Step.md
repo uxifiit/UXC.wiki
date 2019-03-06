@@ -20,24 +20,17 @@ Each questionary and its questions may be identified with `id`. This is used for
     * `isRequired` : boolean - specifies whether the question must be answered in order to continue in the sessions.
     * Other settings specific to each answer type. Currently, these are supported: 
         * *Text input answer*
-            * `actionType : "WriteQuestionAnswer"`
+            * `actionType : "WriteAnswerQuestion"`
             * `validAnswerRegexPattern` : string - if not empty and `isRequired` is set to `true`, the regex pattern is used to check for correctness of the answer.
             * `isMultiline` : boolean - if `true` the input field accepts text wrapping.
               * default value: `false`
             * `width` : double - sets the width of the input field.
             * `height` : double - sets the height of the input field, works for multiline input only.
         * *Choose answer*
-            * `actionType : "ChooseQuestionAnswer"`
+            * `actionType : "ChooseAnswerQuestion"`
             * `answers` : string[] - array of available answers for the question. 
             * `limit` : int - maximum number of answers which the participant may choose.
-
-Instructions step can be styled with these additional settings, see [Content Step styling](Content-Step-Styling) for more details.
-* `foreground` : [Color](Content-Step-Styling#Color) (optional) - text foreground color.
-  * default value: `"white"`
-* `background` : [Color](Content-Step-Styling#Color) (optional) - background color.
-  * default value: `"black"`
-* `fontSize` : number
-  * default value: `24`
+            * `minimum`: int (optional) - minimum number of answers that must be chosen. If omitted (or `null` value is passed), defaults to `1`, if `isRequired` is set to `true`; otherwise, 0. 
 
 
 ## Result
@@ -46,8 +39,8 @@ Instructions step can be styled with these additional settings, see [Content Ste
 * `answers` : QuestionAnswer[] - array of answers to each question in the questionary:
     * `questionId` : string
     * `answer` : string
-        * For `WriteQuestionAnswer`, the participant's answer.
-        * For `ChooseQuestionAnswer`, concatenated indices of selected answers, separated with comma `,`.
+        * For `WriteAnswerQuestion`, the participant's answer.
+        * For `ChooseAnswerQuestion`, concatenated indices of selected answers, separated with comma `,`.
 
 
 ## Examples
@@ -65,19 +58,19 @@ Questionary is completed by clicking on the *Submit* button, thus it is not need
         "id": "UserDetails",   
         "questions": [
             {
-                "actionType": "WriteQuestionAnswer",
+                "actionType": "WriteAnswerQuestion",
                 "id": "Name",
                 "question": "Your name",
                 "isRequired": true
             },
             {
-                "actionType": "WriteQuestionAnswer",
+                "actionType": "WriteAnswerQuestion",
                 "id": "Age",
                 "question": "Your age",
                 "validAnswerRegexPattern": "[1-9][0-9]{0,2}"
             },
             {
-                "actionType": "ChooseQuestionAnswer",
+                "actionType": "ChooseAnswerQuestion",
                 "id": "Colors",
                 "question": "Choose your favorite colors (max. 3)",
                 "isRequired": true,

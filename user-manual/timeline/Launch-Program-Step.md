@@ -1,6 +1,7 @@
 Any program available on the computer can be launched in the session. There are mulitple ways to launch and close the program:
-* The program is launched, shown to the user. When the program is closed, the step completes.
-
+* The program is launched, shown to the user. The step completes when the program is closed.
+* The program is launched and kept running. The step completes immediately after the program launched. The program is running during mulitple timeline steps. The program must be closed explicitly using the [Close Program Step](Close-Program-Step), or by user, or by the program itself. The [Show Desktop](Show-Desktop-Step) must be used to allow the participant to interact with the program. 
+* The program is launched and runs in background, it is not shown to the user.
 
 ## Definition
 
@@ -14,6 +15,7 @@ Any program available on the computer can be launched in the session. There are 
     * default value is `false`.
 * `forceClose` : boolean - specifies whether the program should be killed when the step completes. By default, the program is closed gracefully. But certain programs may not close immediately, e.g., waiting for user input ("Do you want to save changes?"). 
     * default value is `false`.
+* `tag` : string - keyword for identification of the launched program, can be used in the *CloseProgram* step.
 
 ## Result
 
@@ -29,10 +31,48 @@ Step completion is allowed by pressing <kbd>F10</kbd>.
     "action": {
         "actionType": "LaunchProgram",
         "path": "c:\\Program Files (x86)\\Google\\Chrome\\Application\\chrome.exe",
-        "arguments": "https://www.uxi.sk/ --kiosk",
+        "arguments": "https://www.uxi.sk/ --kiosk"
     },
     "completion": {
         "hotkeys": [ "F10" ]
     }
 }
 ```
+
+
+Open Chrome web browser in Kiosk mode (fullscreen) and incognito, navigate to the custom website and pass it the participant's name through the URI parameter.
+
+
+```javascript
+{
+    "action": {
+        "actionType": "LaunchProgram",
+        "path": "c:\\Program Files (x86)\\Google\\Chrome\\Application\\chrome.exe",
+        "arguments": "--kiosk --incognito \"https://mywebsite.domain/index.html?participant={Participant.Name}\"",
+        "argumentsParameters": [ "Participant.Name" ],
+        "tag": "browser"
+    },
+    "completion": {
+        "hotkeys": [ "F10" ]
+    }
+}
+```
+
+The participant's name is retrieved in the preceding Questionary step. The arguments in parameter for the URI must match `id` of the questionary and question.
+
+```javascript
+{
+    "action": {
+        "id": "Participant",
+        "questions": [
+            {
+                "actionType": "WriteAnswerQuestion",
+                "id": "Name",
+                "question": "Please, enter your name:",
+                "isRequired": true
+            }
+        ]
+    }
+}
+```
+

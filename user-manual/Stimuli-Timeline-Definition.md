@@ -52,6 +52,7 @@ Currently, these steps are supported:
 * [Questionary](Questionary-Step) *
 * [Show Desktop](Show-Desktop-Step)
 * [Launch Program](Launch-Program-Step)
+* [Close Program](Close-Program-Step)
 * [Fixation Filter](Fixation-Filter-Step)
 
 \* These steps displays content to the participant and may be styled, see [Content Step Styling](Content-Step-Styling) for details.
