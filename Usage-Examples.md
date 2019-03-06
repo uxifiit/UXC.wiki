@@ -28,7 +28,7 @@ See User Manual - [Session Recording Definition](Session-Recording-Definition) a
 * Post-session stimuli timeline (devices are not recording data): 
     * Thank the participant.
 
-[Corresponding Session Definition JSON file](https://github.com/uxifiit/UXC/blob/master/docs/snippets/session-definition/sample.json) for this session can be found in the `docs` directory in the project's repository.
+[Corresponding Session Definition JSON file](https://github.com/uxifiit/UXC/blob/master/docs/session-definition/samples/sample.json) for this session can be found in the `docs` directory in the project's repository.
 
 ## Locally defined session recording
 
