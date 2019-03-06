@@ -1,6 +1,6 @@
 Displays desktop and allows participant interact with operating system or installed applications. 
 
-To complete the step, use the `completion` setting in [Timeline step definition](Session-Recording-Definition#timeline-step-definition).
+To complete the step, use the `completion` setting in [Timeline step definition](Stimuli-Timeline-Definition#timeline-step-definition).
  
 ## Definition 
 
