@@ -13,7 +13,7 @@ UXC is a client application for conducting user studies with eye tracking. UXC i
   + Control the session recording, i.e., to start, stop, query status, or control stimuli timeline playback
   + Send custom events.
 
-UXC is a .NET WPF desktop application licensed under the MIT license. It is developed as an alternative to existing solutions for conducting experiments with eye tracking, e.g., [Tobii Pro Studio](https://www.tobiipro.com/product-listing/tobii-pro-studio/), [SMI Experiment Center](https://www.smivision.com/), [OGama](https://www.ogama.net/), etc.
+UXC is a .NET WPF desktop application for Microsoft Windows, it is licensed under the terms of the GNU General Public License version 3 only as published by the [Free Software Foundation](https://www.fsf.org/). It is developed as an alternative to existing solutions for conducting experiments with eye tracking, e.g., [OGama](https://www.ogama.net/), or commercial products like [Tobii Pro Studio](https://www.tobiipro.com/product-listing/tobii-pro-studio/) or [SMI Experiment Center](https://www.smivision.com/).
 
 ## Supported devices
 
