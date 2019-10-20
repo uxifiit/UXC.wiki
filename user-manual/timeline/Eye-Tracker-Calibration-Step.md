@@ -1,4 +1,4 @@
-Each session with eye tracker should start with the eye tracker calibration. Use this step in the *pre-session* timeline of the [Session Definition](Session-Recording-Definition). 
+Each session with eye tracker should contain eye tracker calibration. Use this step in the *pre-session* timeline of the [Session Definition](Session-Recording-Definition).
 
 For calibrating the eye tracker, circle point is animated on the screen, following the [calibration plan](#calibration-plan) (point sequence), stopping at each point location for a while when the tracker collects data samples for that location on the screen. Time before and after the data collection, while the point is on the target position, can be adjusted in the step definition.
 
