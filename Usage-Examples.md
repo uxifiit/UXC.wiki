@@ -88,10 +88,10 @@ $ curl -X POST \
 * Participant uses your application during the experiment which controls the session recording.
 * During the recording, the eye tracking data and status information about session can be accessed through local API.
 * The external application can also provide its own data during the recording, through the [External Events device API](External-Events-Source) and [Session Settings API](Session-Settings-API).
-* After the recording, the session data are stored:
-   + Locally and can be accessed through the `recording` tab in the UXC window;
-   + In the UXR, if the `UXR` data recorder was specified in the session definition. 
-   + In the buffer during the recorded to be retrieved by your application during or after the recording has finished. Use `Buffer` data recorder in the session definition to enable this option.
+* After the recording, the session data is:
+   + Stored locally and can be accessed through the `recording` tab in the UXC window;
+   + Sent to UXR, if the session was scheduled from UXR or the `"UXR"` data recorder was manually specified in the session definition.
+
 
 See [Data Recorders](Session-Data-Recorders) section for more details about how the data is recorded, stored and available.
 
